@@ -1,0 +1,3 @@
+# Mission
+
+For transportation agencies and researchers who need reliable vehicle trajectories from temporary UAV traffic monitoring, this project is a motion-based re-association study that investigates how different forms of motion history affect recovery of vehicle identity after temporary occlusion. Unlike a standard constant-velocity tracking baseline, it compares observation-centric and history-based motion cues while keeping the rest of the tracking pipeline as fixed as possible.
