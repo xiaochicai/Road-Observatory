@@ -1,0 +1,2 @@
+# Verified with Python 3.12.14. Check script only; model dependencies are not validated.
+Pillow==12.3.0
