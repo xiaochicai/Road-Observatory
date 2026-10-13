@@ -1,0 +1,53 @@
+# Local environments, downloaded dependencies, and editor settings
+.venv/
+venv/
+.local/
+/Ultralytics/
+.vscode/
+.idea/
+
+# Python caches and generated package files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+/build/
+/dist/
+
+# Local credentials (keep a shareable example if needed)
+.env
+.env.*
+!.env.example
+
+# Datasets, model weights, and training output
+/models/
+/datasets/
+/runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Reproducible intermediate results; keep JSON summaries and JPG evidence
+/results/smoke/
+/results/**/*.csv
+/results/**/*.npz
+/results/**/*.npy
+
+# Videos stay local except the compact presentation demo
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+!/prensentation/comparison.mp4
+
+# Operating-system and Office temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp

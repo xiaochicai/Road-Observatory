@@ -1,0 +1,2305 @@
+{
+  "sequences": 50,
+  "frames": 40735,
+  "low_altitude_sequences": 18,
+  "low_altitude_train_sequences": 10,
+  "preview_sequence": "M1306",
+  "preview_frames": [
+    52,
+    67,
+    82
+  ],
+  "records": [
+    {
+      "sequence": "M0203",
+      "split": "test",
+      "frames": 1007,
+      "identities": 56,
+      "low_altitude": true,
+      "attributes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 5619
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 2,
+          "before": 330,
+          "after": 843,
+          "missing_frames": 512
+        },
+        {
+          "id": 2,
+          "before": 900,
+          "after": 922,
+          "missing_frames": 21
+        },
+        {
+          "id": 2,
+          "before": 958,
+          "after": 997,
+          "missing_frames": 38
+        },
+        {
+          "id": 22,
+          "before": 851,
+          "after": 862,
+          "missing_frames": 10
+        },
+        {
+          "id": 22,
+          "before": 871,
+          "after": 882,
+          "missing_frames": 10
+        },
+        {
+          "id": 27,
+          "before": 694,
+          "after": 701,
+          "missing_frames": 6
+        },
+        {
+          "id": 31,
+          "before": 810,
+          "after": 821,
+          "missing_frames": 10
+        },
+        {
+          "id": 33,
+          "before": 211,
+          "after": 222,
+          "missing_frames": 10
+        },
+        {
+          "id": 41,
+          "before": 330,
+          "after": 341,
+          "missing_frames": 10
+        },
+        {
+          "id": 42,
+          "before": 320,
+          "after": 351,
+          "missing_frames": 30
+        },
+        {
+          "id": 51,
+          "before": 230,
+          "after": 262,
+          "missing_frames": 31
+        },
+        {
+          "id": 60,
+          "before": 90,
+          "after": 101,
+          "missing_frames": 10
+        },
+        {
+          "id": 63,
+          "before": 200,
+          "after": 241,
+          "missing_frames": 40
+        }
+      ]
+    },
+    {
+      "sequence": "M0205",
+      "split": "test",
+      "frames": 646,
+      "identities": 27,
+      "low_altitude": true,
+      "attributes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 4806,
+        "4": 642,
+        "3": 10
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 3,
+          "before": 190,
+          "after": 201,
+          "missing_frames": 10
+        },
+        {
+          "id": 3,
+          "before": 390,
+          "after": 471,
+          "missing_frames": 80
+        },
+        {
+          "id": 6,
+          "before": 251,
+          "after": 272,
+          "missing_frames": 20
+        },
+        {
+          "id": 19,
+          "before": 370,
+          "after": 451,
+          "missing_frames": 80
+        },
+        {
+          "id": 21,
+          "before": 430,
+          "after": 441,
+          "missing_frames": 10
+        },
+        {
+          "id": 24,
+          "before": 370,
+          "after": 391,
+          "missing_frames": 20
+        },
+        {
+          "id": 25,
+          "before": 401,
+          "after": 412,
+          "missing_frames": 10
+        },
+        {
+          "id": 25,
+          "before": 561,
+          "after": 602,
+          "missing_frames": 40
+        },
+        {
+          "id": 26,
+          "before": 630,
+          "after": 641,
+          "missing_frames": 10
+        }
+      ]
+    },
+    {
+      "sequence": "M0208",
+      "split": "test",
+      "frames": 265,
+      "identities": 10,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 790
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 5,
+          "before": 172,
+          "after": 176,
+          "missing_frames": 3
+        }
+      ]
+    },
+    {
+      "sequence": "M0209",
+      "split": "test",
+      "frames": 1576,
+      "identities": 55,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "occlusion_counts": {
+        "4": 6055,
+        "3": 149,
+        "2": 209,
+        "1": 11813
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 9,
+          "before": 390,
+          "after": 444,
+          "missing_frames": 53
+        },
+        {
+          "id": 15,
+          "before": 924,
+          "after": 930,
+          "missing_frames": 5
+        },
+        {
+          "id": 18,
+          "before": 811,
+          "after": 888,
+          "missing_frames": 76
+        },
+        {
+          "id": 20,
+          "before": 1061,
+          "after": 1222,
+          "missing_frames": 160
+        },
+        {
+          "id": 29,
+          "before": 1317,
+          "after": 1322,
+          "missing_frames": 4
+        },
+        {
+          "id": 32,
+          "before": 1372,
+          "after": 1394,
+          "missing_frames": 21
+        },
+        {
+          "id": 45,
+          "before": 1536,
+          "after": 1540,
+          "missing_frames": 3
+        },
+        {
+          "id": 52,
+          "before": 483,
+          "after": 499,
+          "missing_frames": 15
+        },
+        {
+          "id": 53,
+          "before": 680,
+          "after": 812,
+          "missing_frames": 131
+        }
+      ]
+    },
+    {
+      "sequence": "M0403",
+      "split": "test",
+      "frames": 514,
+      "identities": 98,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 31403
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 15,
+          "before": 119,
+          "after": 128,
+          "missing_frames": 8
+        },
+        {
+          "id": 43,
+          "before": 36,
+          "after": 49,
+          "missing_frames": 12
+        },
+        {
+          "id": 72,
+          "before": 501,
+          "after": 505,
+          "missing_frames": 3
+        },
+        {
+          "id": 73,
+          "before": 250,
+          "after": 261,
+          "missing_frames": 10
+        },
+        {
+          "id": 77,
+          "before": 308,
+          "after": 317,
+          "missing_frames": 8
+        }
+      ]
+    },
+    {
+      "sequence": "M0601",
+      "split": "test",
+      "frames": 372,
+      "identities": 51,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 10377,
+        "3": 31,
+        "4": 15
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 6,
+          "before": 52,
+          "after": 322,
+          "missing_frames": 269
+        },
+        {
+          "id": 7,
+          "before": 125,
+          "after": 322,
+          "missing_frames": 196
+        },
+        {
+          "id": 17,
+          "before": 307,
+          "after": 322,
+          "missing_frames": 14
+        },
+        {
+          "id": 23,
+          "before": 146,
+          "after": 322,
+          "missing_frames": 175
+        },
+        {
+          "id": 28,
+          "before": 180,
+          "after": 322,
+          "missing_frames": 141
+        },
+        {
+          "id": 29,
+          "before": 306,
+          "after": 322,
+          "missing_frames": 15
+        },
+        {
+          "id": 36,
+          "before": 108,
+          "after": 322,
+          "missing_frames": 213
+        },
+        {
+          "id": 37,
+          "before": 33,
+          "after": 322,
+          "missing_frames": 288
+        },
+        {
+          "id": 38,
+          "before": 272,
+          "after": 322,
+          "missing_frames": 49
+        },
+        {
+          "id": 42,
+          "before": 246,
+          "after": 322,
+          "missing_frames": 75
+        },
+        {
+          "id": 43,
+          "before": 246,
+          "after": 322,
+          "missing_frames": 75
+        },
+        {
+          "id": 44,
+          "before": 155,
+          "after": 322,
+          "missing_frames": 166
+        }
+      ]
+    },
+    {
+      "sequence": "M0602",
+      "split": "test",
+      "frames": 480,
+      "identities": 77,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 15244,
+        "3": 725,
+        "4": 2313,
+        "2": 446
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 11,
+          "before": 48,
+          "after": 226,
+          "missing_frames": 177
+        },
+        {
+          "id": 17,
+          "before": 60,
+          "after": 89,
+          "missing_frames": 28
+        },
+        {
+          "id": 18,
+          "before": 82,
+          "after": 148,
+          "missing_frames": 65
+        },
+        {
+          "id": 33,
+          "before": 196,
+          "after": 216,
+          "missing_frames": 19
+        },
+        {
+          "id": 34,
+          "before": 91,
+          "after": 148,
+          "missing_frames": 56
+        },
+        {
+          "id": 35,
+          "before": 65,
+          "after": 148,
+          "missing_frames": 82
+        },
+        {
+          "id": 65,
+          "before": 253,
+          "after": 322,
+          "missing_frames": 68
+        },
+        {
+          "id": 69,
+          "before": 206,
+          "after": 322,
+          "missing_frames": 115
+        },
+        {
+          "id": 75,
+          "before": 127,
+          "after": 135,
+          "missing_frames": 7
+        },
+        {
+          "id": 78,
+          "before": 299,
+          "after": 322,
+          "missing_frames": 22
+        },
+        {
+          "id": 80,
+          "before": 270,
+          "after": 310,
+          "missing_frames": 39
+        }
+      ]
+    },
+    {
+      "sequence": "M0606",
+      "split": "test",
+      "frames": 1374,
+      "identities": 95,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 17149,
+        "4": 517,
+        "3": 79,
+        "2": 9
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M0701",
+      "split": "test",
+      "frames": 1308,
+      "identities": 152,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 94043
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 2,
+          "before": 307,
+          "after": 321,
+          "missing_frames": 13
+        },
+        {
+          "id": 60,
+          "before": 126,
+          "after": 151,
+          "missing_frames": 24
+        },
+        {
+          "id": 103,
+          "before": 1142,
+          "after": 1148,
+          "missing_frames": 5
+        }
+      ]
+    },
+    {
+      "sequence": "M0801",
+      "split": "test",
+      "frames": 298,
+      "identities": 24,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 4147
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 2,
+          "before": 140,
+          "after": 151,
+          "missing_frames": 10
+        },
+        {
+          "id": 4,
+          "before": 200,
+          "after": 211,
+          "missing_frames": 10
+        },
+        {
+          "id": 21,
+          "before": 20,
+          "after": 31,
+          "missing_frames": 10
+        },
+        {
+          "id": 22,
+          "before": 40,
+          "after": 51,
+          "missing_frames": 10
+        },
+        {
+          "id": 23,
+          "before": 50,
+          "after": 61,
+          "missing_frames": 10
+        },
+        {
+          "id": 24,
+          "before": 70,
+          "after": 81,
+          "missing_frames": 10
+        }
+      ]
+    },
+    {
+      "sequence": "M0802",
+      "split": "test",
+      "frames": 1101,
+      "identities": 67,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 29525,
+        "4": 2487,
+        "3": 25,
+        "2": 37
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 54,
+          "before": 120,
+          "after": 322,
+          "missing_frames": 201
+        },
+        {
+          "id": 55,
+          "before": 100,
+          "after": 322,
+          "missing_frames": 221
+        },
+        {
+          "id": 56,
+          "before": 210,
+          "after": 322,
+          "missing_frames": 111
+        }
+      ]
+    },
+    {
+      "sequence": "M1001",
+      "split": "test",
+      "frames": 1859,
+      "identities": 90,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "occlusion_counts": {
+        "4": 160,
+        "1": 22234,
+        "2": 203,
+        "3": 36
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 1,
+          "before": 43,
+          "after": 77,
+          "missing_frames": 33
+        },
+        {
+          "id": 10,
+          "before": 52,
+          "after": 56,
+          "missing_frames": 3
+        },
+        {
+          "id": 16,
+          "before": 1337,
+          "after": 1405,
+          "missing_frames": 67
+        },
+        {
+          "id": 20,
+          "before": 1461,
+          "after": 1465,
+          "missing_frames": 3
+        },
+        {
+          "id": 22,
+          "before": 1387,
+          "after": 1391,
+          "missing_frames": 3
+        },
+        {
+          "id": 57,
+          "before": 1800,
+          "after": 1822,
+          "missing_frames": 21
+        },
+        {
+          "id": 75,
+          "before": 312,
+          "after": 325,
+          "missing_frames": 12
+        },
+        {
+          "id": 91,
+          "before": 132,
+          "after": 137,
+          "missing_frames": 4
+        },
+        {
+          "id": 100,
+          "before": 558,
+          "after": 562,
+          "missing_frames": 3
+        },
+        {
+          "id": 101,
+          "before": 588,
+          "after": 592,
+          "missing_frames": 3
+        }
+      ]
+    },
+    {
+      "sequence": "M1004",
+      "split": "test",
+      "frames": 269,
+      "identities": 40,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 4907,
+        "4": 72
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1007",
+      "split": "test",
+      "frames": 659,
+      "identities": 35,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 4672,
+        "4": 8
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 9,
+          "before": 600,
+          "after": 643,
+          "missing_frames": 42
+        }
+      ]
+    },
+    {
+      "sequence": "M1009",
+      "split": "test",
+      "frames": 604,
+      "identities": 29,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 10387,
+        "4": 79
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1101",
+      "split": "test",
+      "frames": 864,
+      "identities": 48,
+      "low_altitude": true,
+      "attributes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 7350,
+        "2": 43,
+        "3": 80,
+        "4": 418
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 35,
+          "before": 140,
+          "after": 322,
+          "missing_frames": 181
+        },
+        {
+          "id": 36,
+          "before": 216,
+          "after": 322,
+          "missing_frames": 105
+        },
+        {
+          "id": 38,
+          "before": 274,
+          "after": 322,
+          "missing_frames": 47
+        },
+        {
+          "id": 39,
+          "before": 67,
+          "after": 109,
+          "missing_frames": 41
+        },
+        {
+          "id": 44,
+          "before": 186,
+          "after": 322,
+          "missing_frames": 135
+        },
+        {
+          "id": 49,
+          "before": 77,
+          "after": 322,
+          "missing_frames": 244
+        },
+        {
+          "id": 50,
+          "before": 108,
+          "after": 129,
+          "missing_frames": 20
+        },
+        {
+          "id": 50,
+          "before": 236,
+          "after": 322,
+          "missing_frames": 85
+        }
+      ]
+    },
+    {
+      "sequence": "M1301",
+      "split": "test",
+      "frames": 1182,
+      "identities": 115,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 34255,
+        "4": 4208,
+        "3": 294,
+        "2": 523
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 7,
+          "before": 832,
+          "after": 836,
+          "missing_frames": 3
+        },
+        {
+          "id": 11,
+          "before": 821,
+          "after": 826,
+          "missing_frames": 4
+        },
+        {
+          "id": 14,
+          "before": 417,
+          "after": 510,
+          "missing_frames": 92
+        },
+        {
+          "id": 18,
+          "before": 700,
+          "after": 811,
+          "missing_frames": 110
+        },
+        {
+          "id": 30,
+          "before": 1035,
+          "after": 1041,
+          "missing_frames": 5
+        },
+        {
+          "id": 30,
+          "before": 1073,
+          "after": 1089,
+          "missing_frames": 15
+        },
+        {
+          "id": 36,
+          "before": 1136,
+          "after": 1141,
+          "missing_frames": 4
+        },
+        {
+          "id": 88,
+          "before": 1166,
+          "after": 1170,
+          "missing_frames": 3
+        },
+        {
+          "id": 93,
+          "before": 405,
+          "after": 513,
+          "missing_frames": 107
+        },
+        {
+          "id": 94,
+          "before": 213,
+          "after": 218,
+          "missing_frames": 4
+        },
+        {
+          "id": 98,
+          "before": 856,
+          "after": 861,
+          "missing_frames": 4
+        }
+      ]
+    },
+    {
+      "sequence": "M1302",
+      "split": "test",
+      "frames": 719,
+      "identities": 50,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 12989,
+        "4": 6883,
+        "3": 208,
+        "2": 758
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 9,
+          "before": 430,
+          "after": 435,
+          "missing_frames": 4
+        },
+        {
+          "id": 19,
+          "before": 10,
+          "after": 15,
+          "missing_frames": 4
+        },
+        {
+          "id": 50,
+          "before": 63,
+          "after": 128,
+          "missing_frames": 64
+        },
+        {
+          "id": 58,
+          "before": 83,
+          "after": 124,
+          "missing_frames": 40
+        }
+      ]
+    },
+    {
+      "sequence": "M1303",
+      "split": "test",
+      "frames": 445,
+      "identities": 56,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 7276,
+        "4": 3147,
+        "3": 262,
+        "2": 194
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 52,
+          "before": 252,
+          "after": 258,
+          "missing_frames": 5
+        }
+      ]
+    },
+    {
+      "sequence": "M1401",
+      "split": "test",
+      "frames": 1050,
+      "identities": 52,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 13798,
+        "4": 1095,
+        "3": 114,
+        "2": 566
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M0101",
+      "split": "train",
+      "frames": 407,
+      "identities": 20,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 5354,
+        "4": 60
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 20,
+          "before": 34,
+          "after": 90,
+          "missing_frames": 55
+        }
+      ]
+    },
+    {
+      "sequence": "M0201",
+      "split": "train",
+      "frames": 1076,
+      "identities": 40,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 5898,
+        "4": 380,
+        "3": 63,
+        "2": 176
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 12,
+          "before": 630,
+          "after": 811,
+          "missing_frames": 180
+        },
+        {
+          "id": 13,
+          "before": 730,
+          "after": 781,
+          "missing_frames": 50
+        }
+      ]
+    },
+    {
+      "sequence": "M0202",
+      "split": "train",
+      "frames": 291,
+      "identities": 23,
+      "low_altitude": true,
+      "attributes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 3729,
+        "4": 88
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M0204",
+      "split": "train",
+      "frames": 350,
+      "identities": 27,
+      "low_altitude": true,
+      "attributes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 2923,
+        "4": 289,
+        "3": 64,
+        "2": 60
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 1,
+          "before": 81,
+          "after": 87,
+          "missing_frames": 5
+        },
+        {
+          "id": 11,
+          "before": 81,
+          "after": 87,
+          "missing_frames": 5
+        },
+        {
+          "id": 14,
+          "before": 100,
+          "after": 337,
+          "missing_frames": 236
+        },
+        {
+          "id": 18,
+          "before": 75,
+          "after": 103,
+          "missing_frames": 27
+        },
+        {
+          "id": 22,
+          "before": 75,
+          "after": 81,
+          "missing_frames": 5
+        }
+      ]
+    },
+    {
+      "sequence": "M0206",
+      "split": "train",
+      "frames": 562,
+      "identities": 19,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 4028,
+        "4": 1075,
+        "3": 180
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M0207",
+      "split": "train",
+      "frames": 885,
+      "identities": 3,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 759,
+        "4": 79,
+        "3": 134,
+        "2": 90
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M0210",
+      "split": "train",
+      "frames": 583,
+      "identities": 33,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 5989,
+        "4": 131,
+        "3": 89,
+        "2": 312
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M0301",
+      "split": "train",
+      "frames": 325,
+      "identities": 18,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 1629
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 18,
+          "before": 256,
+          "after": 269,
+          "missing_frames": 12
+        },
+        {
+          "id": 19,
+          "before": 256,
+          "after": 269,
+          "missing_frames": 12
+        }
+      ]
+    },
+    {
+      "sequence": "M0401",
+      "split": "train",
+      "frames": 613,
+      "identities": 59,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 10389,
+        "4": 7
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M0402",
+      "split": "train",
+      "frames": 410,
+      "identities": 45,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 8402,
+        "4": 1688,
+        "3": 120
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 1,
+          "before": 111,
+          "after": 282,
+          "missing_frames": 170
+        },
+        {
+          "id": 2,
+          "before": 81,
+          "after": 281,
+          "missing_frames": 199
+        }
+      ]
+    },
+    {
+      "sequence": "M0501",
+      "split": "train",
+      "frames": 352,
+      "identities": 20,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 4583
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 10,
+          "before": 191,
+          "after": 202,
+          "missing_frames": 10
+        },
+        {
+          "id": 10,
+          "before": 211,
+          "after": 221,
+          "missing_frames": 9
+        }
+      ]
+    },
+    {
+      "sequence": "M0603",
+      "split": "train",
+      "frames": 2035,
+      "identities": 71,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "occlusion_counts": {
+        "1": 43368,
+        "4": 349,
+        "3": 574,
+        "2": 435
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 25,
+          "before": 1070,
+          "after": 1222,
+          "missing_frames": 151
+        }
+      ]
+    },
+    {
+      "sequence": "M0604",
+      "split": "train",
+      "frames": 1079,
+      "identities": 45,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 11942,
+        "4": 2970,
+        "3": 546
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 17,
+          "before": 490,
+          "after": 501,
+          "missing_frames": 10
+        },
+        {
+          "id": 33,
+          "before": 24,
+          "after": 31,
+          "missing_frames": 6
+        },
+        {
+          "id": 33,
+          "before": 70,
+          "after": 81,
+          "missing_frames": 10
+        },
+        {
+          "id": 33,
+          "before": 100,
+          "after": 121,
+          "missing_frames": 20
+        }
+      ]
+    },
+    {
+      "sequence": "M0605",
+      "split": "train",
+      "frames": 787,
+      "identities": 69,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 10776,
+        "3": 298,
+        "2": 187,
+        "4": 375
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 48,
+          "before": 730,
+          "after": 741,
+          "missing_frames": 10
+        },
+        {
+          "id": 49,
+          "before": 730,
+          "after": 740,
+          "missing_frames": 9
+        },
+        {
+          "id": 62,
+          "before": 670,
+          "after": 731,
+          "missing_frames": 60
+        },
+        {
+          "id": 74,
+          "before": 110,
+          "after": 121,
+          "missing_frames": 10
+        }
+      ]
+    },
+    {
+      "sequence": "M0702",
+      "split": "train",
+      "frames": 777,
+      "identities": 94,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 42196,
+        "4": 3931
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 66,
+          "before": 451,
+          "after": 662,
+          "missing_frames": 210
+        },
+        {
+          "id": 69,
+          "before": 473,
+          "after": 692,
+          "missing_frames": 218
+        }
+      ]
+    },
+    {
+      "sequence": "M0703",
+      "split": "train",
+      "frames": 683,
+      "identities": 89,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 16503,
+        "4": 3
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 42,
+          "before": 360,
+          "after": 561,
+          "missing_frames": 200
+        },
+        {
+          "id": 53,
+          "before": 630,
+          "after": 641,
+          "missing_frames": 10
+        },
+        {
+          "id": 74,
+          "before": 270,
+          "after": 281,
+          "missing_frames": 10
+        },
+        {
+          "id": 96,
+          "before": 490,
+          "after": 578,
+          "missing_frames": 87
+        }
+      ]
+    },
+    {
+      "sequence": "M0704",
+      "split": "train",
+      "frames": 832,
+      "identities": 97,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 27869,
+        "4": 1883,
+        "3": 1294,
+        "2": 482
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 72,
+          "before": 336,
+          "after": 812,
+          "missing_frames": 475
+        },
+        {
+          "id": 87,
+          "before": 270,
+          "after": 322,
+          "missing_frames": 51
+        },
+        {
+          "id": 89,
+          "before": 6,
+          "after": 322,
+          "missing_frames": 315
+        }
+      ]
+    },
+    {
+      "sequence": "M0901",
+      "split": "train",
+      "frames": 1906,
+      "identities": 22,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "occlusion_counts": {
+        "1": 14902,
+        "4": 130
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 7,
+          "before": 1052,
+          "after": 1107,
+          "missing_frames": 54
+        },
+        {
+          "id": 9,
+          "before": 371,
+          "after": 451,
+          "missing_frames": 79
+        },
+        {
+          "id": 9,
+          "before": 1053,
+          "after": 1101,
+          "missing_frames": 47
+        },
+        {
+          "id": 12,
+          "before": 1213,
+          "after": 1351,
+          "missing_frames": 137
+        },
+        {
+          "id": 15,
+          "before": 111,
+          "after": 192,
+          "missing_frames": 80
+        }
+      ]
+    },
+    {
+      "sequence": "M0902",
+      "split": "train",
+      "frames": 384,
+      "identities": 12,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 2582,
+        "4": 384
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1002",
+      "split": "train",
+      "frames": 660,
+      "identities": 40,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 11324,
+        "4": 160
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1003",
+      "split": "train",
+      "frames": 1346,
+      "identities": 42,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 13118,
+        "4": 242,
+        "3": 20
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 46,
+          "before": 428,
+          "after": 622,
+          "missing_frames": 193
+        }
+      ]
+    },
+    {
+      "sequence": "M1005",
+      "split": "train",
+      "frames": 537,
+      "identities": 34,
+      "low_altitude": true,
+      "attributes": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 6138,
+        "4": 4137,
+        "3": 1059,
+        "2": 38
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 2,
+          "before": 50,
+          "after": 196,
+          "missing_frames": 145
+        }
+      ]
+    },
+    {
+      "sequence": "M1006",
+      "split": "train",
+      "frames": 708,
+      "identities": 69,
+      "low_altitude": true,
+      "attributes": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 20059,
+        "4": 2426,
+        "3": 332,
+        "2": 174
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1008",
+      "split": "train",
+      "frames": 569,
+      "identities": 11,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 3982
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1102",
+      "split": "train",
+      "frames": 967,
+      "identities": 63,
+      "low_altitude": false,
+      "attributes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 23570,
+        "4": 734,
+        "3": 67
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1201",
+      "split": "train",
+      "frames": 1197,
+      "identities": 59,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 24893,
+        "4": 1964,
+        "3": 388,
+        "2": 23
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 13,
+          "before": 503,
+          "after": 622,
+          "missing_frames": 118
+        },
+        {
+          "id": 39,
+          "before": 1154,
+          "after": 1197,
+          "missing_frames": 42
+        },
+        {
+          "id": 61,
+          "before": 1120,
+          "after": 1127,
+          "missing_frames": 6
+        }
+      ]
+    },
+    {
+      "sequence": "M1202",
+      "split": "train",
+      "frames": 472,
+      "identities": 24,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 4926,
+        "2": 854,
+        "3": 443,
+        "4": 1515
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 23,
+          "before": 31,
+          "after": 322,
+          "missing_frames": 290
+        }
+      ]
+    },
+    {
+      "sequence": "M1304",
+      "split": "train",
+      "frames": 1550,
+      "identities": 81,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 22940,
+        "4": 1675,
+        "3": 59,
+        "2": 161
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 41,
+          "before": 130,
+          "after": 202,
+          "missing_frames": 71
+        },
+        {
+          "id": 68,
+          "before": 1314,
+          "after": 1471,
+          "missing_frames": 156
+        },
+        {
+          "id": 89,
+          "before": 1300,
+          "after": 1441,
+          "missing_frames": 140
+        }
+      ]
+    },
+    {
+      "sequence": "M1305",
+      "split": "train",
+      "frames": 600,
+      "identities": 63,
+      "low_altitude": false,
+      "attributes": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "1": 9484,
+        "4": 448,
+        "3": 218,
+        "2": 1044
+      },
+      "annotation_gap_candidates": []
+    },
+    {
+      "sequence": "M1306",
+      "split": "train",
+      "frames": 1200,
+      "identities": 74,
+      "low_altitude": true,
+      "attributes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "occlusion_counts": {
+        "3": 2064,
+        "1": 8431,
+        "4": 8782,
+        "2": 2272
+      },
+      "annotation_gap_candidates": [
+        {
+          "id": 1,
+          "before": 330,
+          "after": 820,
+          "missing_frames": 489
+        },
+        {
+          "id": 3,
+          "before": 398,
+          "after": 890,
+          "missing_frames": 491
+        },
+        {
+          "id": 4,
+          "before": 345,
+          "after": 722,
+          "missing_frames": 376
+        },
+        {
+          "id": 9,
+          "before": 460,
+          "after": 641,
+          "missing_frames": 180
+        },
+        {
+          "id": 9,
+          "before": 860,
+          "after": 871,
+          "missing_frames": 10
+        },
+        {
+          "id": 29,
+          "before": 650,
+          "after": 661,
+          "missing_frames": 10
+        },
+        {
+          "id": 36,
+          "before": 770,
+          "after": 781,
+          "missing_frames": 10
+        },
+        {
+          "id": 38,
+          "before": 810,
+          "after": 821,
+          "missing_frames": 10
+        },
+        {
+          "id": 44,
+          "before": 470,
+          "after": 686,
+          "missing_frames": 215
+        },
+        {
+          "id": 44,
+          "before": 891,
+          "after": 901,
+          "missing_frames": 9
+        },
+        {
+          "id": 50,
+          "before": 155,
+          "after": 211,
+          "missing_frames": 55
+        },
+        {
+          "id": 52,
+          "before": 370,
+          "after": 381,
+          "missing_frames": 10
+        },
+        {
+          "id": 52,
+          "before": 390,
+          "after": 401,
+          "missing_frames": 10
+        },
+        {
+          "id": 60,
+          "before": 330,
+          "after": 341,
+          "missing_frames": 10
+        },
+        {
+          "id": 64,
+          "before": 601,
+          "after": 612,
+          "missing_frames": 10
+        }
+      ]
+    }
+  ],
+  "caution": "Annotation gaps are candidates, not confirmed natural occlusions. Preview shows ground truth, not predictions."
+}
