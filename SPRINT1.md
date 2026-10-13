@@ -5,9 +5,9 @@
 
 ## 1. Mission and Primary User
 
-For a transportation analyst using temporary UAV road video who needs reliable vehicle trajectories and counts, this project compares motion-based re-association methods against a constant-velocity baseline to determine when they restore vehicle identity after temporary occlusion.
+For traffic analysts who need continuous vehicle tracks from UAV video, this project is a re-association study that evaluates identity recovery after occlusion using observation-based motion cues, unlike a constant-velocity baseline.
 
-This is a working mission, subject to the first feasibility test. The primary user is a transportation analyst reviewing a temporary road survey without permanent cameras. They need one physical vehicle to retain one identity so fragmented tracks do not inflate counts or distort trajectories. This sprint studies offline RGB video analysis, without drone control or personal identification.
+This working mission keeps the original research focus; the wording is shorter, not a change in direction. The baseline is an experimental alternative; current user practice is unverified. The primary user is a transportation analyst reviewing a temporary road survey without permanent cameras. They need one physical vehicle to retain one identity so fragmented tracks do not inflate counts or distort trajectories. This sprint studies offline RGB video analysis, without drone control or personal identification.
 
 ## 2. Top Five User Stories
 
@@ -15,11 +15,11 @@ All stories are owned by Xiaochi Cai. Each must become an assigned GitHub issue 
 
 | Story | Acceptance criteria for this sprint |
 |---|---|
-| As an analyst, I want to recover the original vehicle ID after occlusion so one vehicle keeps one trajectory. | Record the pre-gap and post-gap predicted IDs for each eligible event; report correct recovery, fragmentation, incorrect association, or missed recovery. |
-| As an analyst, I want to understand whether motion changes make recovery harder. | Label observable straight-motion and turning/speed-change cases; compare available groups and report absent or undersampled groups. |
-| As a researcher, I want a controlled comparison of motion association methods. | Run SORT and OC-SORT on identical cached YOLO detections and evaluation sequences; record settings and differences in track management. |
-| As a researcher, I want identity-sensitive evaluation. | Report event-level recovery counts/rate, ID switches, and IDF1; add HOTA if integration succeeds. |
-| As a researcher, I want to understand failures. | Record gap duration, nearby competing vehicles, and observable motion/camera changes; explain representative successes and failures with video or trajectory plots. |
+| As a transportation analyst, I want a vehicle that reappears after temporary occlusion to be re-associated with its original track, so that one physical vehicle is represented by one continuous trajectory. | Record each eligible event's GT ID, frame boundaries, pre/post predicted IDs, outcome, and recovery-rate denominator. |
+| As a traffic analyst, I want recovery results separated by motion conditions so that I know when vehicle trajectories are unreliable. | Label motion groups and unknown cases; report per-group counts and recovery rates. Missing required groups remain incomplete, with reasons. |
+| As a researcher, I want to compare different ways of using motion information during re-association, so that I can determine when a simple constant-velocity model is sufficient and when additional motion history is useful. | Run SORT and OC-SORT on identical cached detections and sequences; record settings and differences. Additional history methods are extensions. |
+| As a researcher, I want the evaluation to include identity-sensitive tracking metrics, so that improvements or failures in re-association are not hidden by frame-level detection accuracy. | Report ID switches, IDF1, and event recovery for both trackers, with settings/run commands. HOTA is optional; missing mandatory metrics mean incomplete. |
+| As a researcher, I want to know the conditions under which each motion-based re-association strategy succeeds or fails, so that conclusions are tied to observable cases instead of unsupported claims of general improvement. | Record gap duration, motion/competition/unknown labels; show at least one failed or ambiguous case with linked evidence and a success if observed. |
 
 The previously proposed additional history-based method is an extension, outside the minimum sprint commitment.
 
@@ -27,9 +27,9 @@ The previously proposed additional history-based method is an extension, outside
 
 **Primary candidate:** [UAVDT](https://sites.google.com/view/daweidu/projects/uavdt), using UAVDT-Benchmark-M, DET/MOT annotations and toolkit, and sequence attributes. Prioritize low-altitude (10–30 m) road sequences. [VisDrone-MOT](https://github.com/VisDrone/VisDrone-Dataset) is a secondary dataset for a later transfer check.
 
-**Current evidence:** Extracted data load successfully: 50 sequences, 40,735 frames, and 18 low-altitude sequences (10 train). A script parses vehicle IDs and occlusion annotations and produces a ground-truth preview for M1306. There are 86 low-altitude annotation-gap candidates, not yet confirmed natural occlusions. See `docs/FEASIBILITY.md`. Hardware inspection confirmed an RTX 3060 with 12 GB VRAM and i7-9700K; approximately 500 GB storage is available according to the owner. Model compatibility and training throughput remain unverified.
+**Current evidence:** Extracted data load successfully: 50 sequences, 40,735 frames, and 18 low-altitude sequences (10 train). A script parses vehicle IDs and occlusion annotations and produces a ground-truth preview for M1306. There are 86 low-altitude annotation-gap candidates, not yet confirmed natural occlusions. See `docs/FEASIBILITY.md`. Hardware inspection confirmed an RTX 3060 with 12 GB VRAM and i7-9700K; approximately 500 GB storage is available according to the owner. GPU inference and both preliminary trackers have been verified on 600 frames. Training throughput remains unverified because no fine-tuning has been performed.
 
-**First feasibility test:** Annotation loading and visualization passed; manually inspect candidate disappearance/reappearance events next. Commit the loader, instructions, and permissible evidence. Keep bulk data outside Git and document sources and paths. Successful data loading does not yet prove the tracking pipeline runs.
+**First feasibility test:** Annotation loading and visualization passed. A pretrained YOLO11s pipeline now runs on 600 frames of M1306 with ByteTrack and OC-SORT sharing cached detections (see `docs/DEMO.md`). This preliminary demo does not replace the SORT baseline or establish recovery performance. Manually inspect candidate events next. Keep bulk data outside Git; model fine-tuning and formal evaluation remain pending.
 
 | Tool/resource | Reason for use |
 |---|---|

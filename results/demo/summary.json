@@ -1,0 +1,31 @@
+{
+  "sequence": "M1306",
+  "frames": 600,
+  "fps": 30,
+  "model": "models\\yolo11s.pt",
+  "imgsz": 960,
+  "conf": 0.1,
+  "classes": [
+    "car",
+    "bus",
+    "truck"
+  ],
+  "detection_seconds": 18.114828099998704,
+  "detection_fps": 33.122036636938496,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.176",
+  "trackers": {
+    "bytetrack": {
+      "unique_predicted_ids": 208,
+      "track_rows": 21276,
+      "tracking_render_seconds": 8.561793199998647
+    },
+    "ocsort": {
+      "unique_predicted_ids": 226,
+      "track_rows": 18517,
+      "tracking_render_seconds": 9.002118899999914
+    }
+  },
+  "limitations": "Pretrained detector, no UAVDT fine-tuning. ByteTrack is a preliminary demo, not the planned SORT baseline. No IDF1/HOTA or recovery claim."
+}
