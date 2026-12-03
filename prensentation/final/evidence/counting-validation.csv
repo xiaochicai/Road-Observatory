@@ -1,0 +1,7 @@
+tracker,scope,gt_count,predicted_count,absolute_error,relative_error
+bytetrack,total,5,5,0,0.0
+bytetrack,negative_to_positive,5,5,0,0.0
+bytetrack,positive_to_negative,0,0,0,
+ocsort,total,5,4,1,0.2
+ocsort,negative_to_positive,5,4,1,0.2
+ocsort,positive_to_negative,0,0,0,

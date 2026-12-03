@@ -1,0 +1,79 @@
+{
+  "sequence": "M1306",
+  "frames": 600,
+  "gt_boxes": 13963,
+  "gt_ids": 52,
+  "tracker_config": {
+    "tracker_type": "ocsort",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "delta_t": 3,
+    "inertia": 0.2,
+    "use_byte": false
+  },
+  "ultralytics": "8.4.176",
+  "inputs_sha256": {
+    "detection_cache": "14b7f1f813808b07db32ad880ef4ec8a4dab56e6bed38a159b4d9b8dc72ee4fc",
+    "gt": "d10fde90d313df6b7b63dbd11a6cb15c92b98c3a2450789e59a96529a5e02b36",
+    "original_ocsort": "9a8e22432b848c3049475d5af331ae7dfc22a5e86db031929b365f9208a58fe9",
+    "fixed_detector_events": "e2bc362f65a01e737a224a087771bac120bf9fc48b849b67e15b9bd5aa9d7a64",
+    "fixed_baseline_failure_events": "23c67f794ecf1d94fd845a4d8ce0878a5b4dbe4a9a64c0384a54f08c236cbbff"
+  },
+  "implementation_sha256": {
+    "oc_sort.py": "f0753118dda372e41462d09c79f0ff52015915b336b0297a8dc2d1d1c9593ee8",
+    "byte_tracker.py": "1ecbf425bab3fa047106efd77aab4ff5a67b7ad47417cf1e4422fec022e47b09"
+  },
+  "evaluation_sha256": {
+    "analyze_failures.py": "790b5c18b545f803512da78fa3a6e4973a86c3a935c5a307198cb3c49c71e8cf",
+    "run_ablation.py": "861ae9de45823cf73e3356b6bf1d312f2004d38eb8df3b58c3841f5aec168031"
+  },
+  "interventions": [
+    {
+      "key": "original",
+      "mode": "original",
+      "binding_iou": 0.3,
+      "label": "A \u539f\u59cb\u68c0\u6d4b"
+    },
+    {
+      "key": "geometry",
+      "mode": "geometry",
+      "binding_iou": 0.3,
+      "label": "B \u53ea\u4fee\u6b63\u6846\u5750\u6807"
+    },
+    {
+      "key": "ideal_gt",
+      "mode": "ideal_gt",
+      "binding_iou": 0.3,
+      "label": "C \u7406\u60f3GT\u89c2\u6d4b"
+    },
+    {
+      "key": "geometry_confidence",
+      "mode": "geometry_confidence",
+      "binding_iou": 0.3,
+      "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u63d0\u9ad8\u5df2\u6709\u5206\u6570"
+    },
+    {
+      "key": "geometry_complete",
+      "mode": "geometry_complete",
+      "binding_iou": 0.3,
+      "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u8865\u5145\u7f3a\u5931\u89c2\u6d4b"
+    },
+    {
+      "key": "geometry_gate05",
+      "mode": "geometry",
+      "binding_iou": 0.5,
+      "label": "\u654f\u611f\u6027\uff1a\u53ea\u4fee\u6846\uff0c\u7ed1\u5b9aIoU\u22650.5"
+    }
+  ],
+  "binding": "Per-frame max-cardinality then max-IoU assignment, frozen from ORIGINAL detections, IoU>=0.3 (secondary geometry sensitivity uses 0.5). No temporal GT-ID assistance.",
+  "geometry": "Replace only bound detection coordinates by GT coordinates; keep count/order/score/class and all unbound detections exactly; no NMS after repair; missing original slots stay missing.",
+  "confidence_control": "Starting from geometry, set scores of bound detections to 0.99. Unbound detections unchanged; no new detections.",
+  "completeness_control": "Starting from geometry, append 0.99-score GT boxes lacking original >=0.3 binding. Original scores, classes and unbound detections retained.",
+  "ideal": "Only score=1 valid MOT GT boxes, score 0.99, class car for all. Removes unbound/duplicate detections, repairs geometry, confidence and completeness together. Not a single-factor missing-detection experiment.",
+  "identity_leakage": "Only six box/score/class columns enter tracker; GT ID never enters tracker. All classes treated as vehicles. No GT interpolation during annotation gaps.",
+  "evaluation": "Same diagnostic definitions and frozen 26/55 cohorts as prior ablation; per-frame matching at IoU0.3/0.5/0.7, primary0.5. Not official MOT metrics or deployable performance."
+}

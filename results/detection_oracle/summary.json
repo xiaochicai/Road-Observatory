@@ -1,0 +1,1052 @@
+{
+  "protocol": {
+    "sequence": "M1306",
+    "frames": 600,
+    "gt_boxes": 13963,
+    "gt_ids": 52,
+    "tracker_config": {
+      "tracker_type": "ocsort",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true,
+      "delta_t": 3,
+      "inertia": 0.2,
+      "use_byte": false
+    },
+    "ultralytics": "8.4.176",
+    "inputs_sha256": {
+      "detection_cache": "14b7f1f813808b07db32ad880ef4ec8a4dab56e6bed38a159b4d9b8dc72ee4fc",
+      "gt": "d10fde90d313df6b7b63dbd11a6cb15c92b98c3a2450789e59a96529a5e02b36",
+      "original_ocsort": "9a8e22432b848c3049475d5af331ae7dfc22a5e86db031929b365f9208a58fe9",
+      "fixed_detector_events": "e2bc362f65a01e737a224a087771bac120bf9fc48b849b67e15b9bd5aa9d7a64",
+      "fixed_baseline_failure_events": "23c67f794ecf1d94fd845a4d8ce0878a5b4dbe4a9a64c0384a54f08c236cbbff"
+    },
+    "implementation_sha256": {
+      "oc_sort.py": "f0753118dda372e41462d09c79f0ff52015915b336b0297a8dc2d1d1c9593ee8",
+      "byte_tracker.py": "1ecbf425bab3fa047106efd77aab4ff5a67b7ad47417cf1e4422fec022e47b09"
+    },
+    "evaluation_sha256": {
+      "analyze_failures.py": "790b5c18b545f803512da78fa3a6e4973a86c3a935c5a307198cb3c49c71e8cf",
+      "run_ablation.py": "861ae9de45823cf73e3356b6bf1d312f2004d38eb8df3b58c3841f5aec168031"
+    },
+    "interventions": [
+      {
+        "key": "original",
+        "mode": "original",
+        "binding_iou": 0.3,
+        "label": "A \u539f\u59cb\u68c0\u6d4b"
+      },
+      {
+        "key": "geometry",
+        "mode": "geometry",
+        "binding_iou": 0.3,
+        "label": "B \u53ea\u4fee\u6b63\u6846\u5750\u6807"
+      },
+      {
+        "key": "ideal_gt",
+        "mode": "ideal_gt",
+        "binding_iou": 0.3,
+        "label": "C \u7406\u60f3GT\u89c2\u6d4b"
+      },
+      {
+        "key": "geometry_confidence",
+        "mode": "geometry_confidence",
+        "binding_iou": 0.3,
+        "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u63d0\u9ad8\u5df2\u6709\u5206\u6570"
+      },
+      {
+        "key": "geometry_complete",
+        "mode": "geometry_complete",
+        "binding_iou": 0.3,
+        "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u8865\u5145\u7f3a\u5931\u89c2\u6d4b"
+      },
+      {
+        "key": "geometry_gate05",
+        "mode": "geometry",
+        "binding_iou": 0.5,
+        "label": "\u654f\u611f\u6027\uff1a\u53ea\u4fee\u6846\uff0c\u7ed1\u5b9aIoU\u22650.5"
+      }
+    ],
+    "binding": "Per-frame max-cardinality then max-IoU assignment, frozen from ORIGINAL detections, IoU>=0.3 (secondary geometry sensitivity uses 0.5). No temporal GT-ID assistance.",
+    "geometry": "Replace only bound detection coordinates by GT coordinates; keep count/order/score/class and all unbound detections exactly; no NMS after repair; missing original slots stay missing.",
+    "confidence_control": "Starting from geometry, set scores of bound detections to 0.99. Unbound detections unchanged; no new detections.",
+    "completeness_control": "Starting from geometry, append 0.99-score GT boxes lacking original >=0.3 binding. Original scores, classes and unbound detections retained.",
+    "ideal": "Only score=1 valid MOT GT boxes, score 0.99, class car for all. Removes unbound/duplicate detections, repairs geometry, confidence and completeness together. Not a single-factor missing-detection experiment.",
+    "identity_leakage": "Only six box/score/class columns enter tracker; GT ID never enters tracker. All classes treated as vehicles. No GT interpolation during annotation gaps.",
+    "evaluation": "Same diagnostic definitions and frozen 26/55 cohorts as prior ablation; per-frame matching at IoU0.3/0.5/0.7, primary0.5. Not official MOT metrics or deployable performance."
+  },
+  "baseline_replay_verified": true,
+  "intervention_counts": [
+    {
+      "config": "original",
+      "label": "A \u539f\u59cb\u68c0\u6d4b",
+      "original_bound_gt": 12921,
+      "original_unbound_gt": 1042,
+      "bound_below_high_threshold": 1511,
+      "input_boxes": 29430
+    },
+    {
+      "config": "geometry",
+      "label": "B \u53ea\u4fee\u6b63\u6846\u5750\u6807",
+      "original_bound_gt": 12921,
+      "original_unbound_gt": 1042,
+      "bound_below_high_threshold": 1511,
+      "input_boxes": 29430
+    },
+    {
+      "config": "ideal_gt",
+      "label": "C \u7406\u60f3GT\u89c2\u6d4b",
+      "original_bound_gt": 12921,
+      "original_unbound_gt": 1042,
+      "bound_below_high_threshold": 1511,
+      "input_boxes": 13963
+    },
+    {
+      "config": "geometry_confidence",
+      "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u63d0\u9ad8\u5df2\u6709\u5206\u6570",
+      "original_bound_gt": 12921,
+      "original_unbound_gt": 1042,
+      "bound_below_high_threshold": 1511,
+      "input_boxes": 29430
+    },
+    {
+      "config": "geometry_complete",
+      "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u8865\u5145\u7f3a\u5931\u89c2\u6d4b",
+      "original_bound_gt": 12921,
+      "original_unbound_gt": 1042,
+      "bound_below_high_threshold": 1511,
+      "input_boxes": 30472
+    },
+    {
+      "config": "geometry_gate05",
+      "label": "\u654f\u611f\u6027\uff1a\u53ea\u4fee\u6846\uff0c\u7ed1\u5b9aIoU\u22650.5",
+      "original_bound_gt": 12523,
+      "original_unbound_gt": 1440,
+      "bound_below_high_threshold": 1264,
+      "input_boxes": 29430
+    }
+  ],
+  "runs": [
+    {
+      "config": "original",
+      "label": "A \u539f\u59cb\u68c0\u6d4b",
+      "metrics": {
+        "0.3": {
+          "matched_gt_boxes": 11441,
+          "coverage": 0.8193797894435293,
+          "unmatched_gt_boxes": 2522,
+          "unmatched_with_high_detection": 378,
+          "id_changes_all_runs": 136,
+          "stable_id_changes": 60,
+          "bounded_output_gaps": 218,
+          "same_id_bounded_gaps": 158,
+          "mixed_predicted_ids": 5,
+          "gt_frames_on_mixed_ids": 410,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 2812,
+          "identity_mixing_details": {
+            "26": [
+              58,
+              49
+            ],
+            "10": [
+              68,
+              69
+            ],
+            "287": [
+              3,
+              61,
+              44
+            ],
+            "306": [
+              51,
+              48
+            ],
+            "708": [
+              51,
+              48
+            ]
+          }
+        },
+        "0.5": {
+          "matched_gt_boxes": 11246,
+          "coverage": 0.8054143092458641,
+          "unmatched_gt_boxes": 2717,
+          "unmatched_with_high_detection": 351,
+          "id_changes_all_runs": 121,
+          "stable_id_changes": 55,
+          "bounded_output_gaps": 212,
+          "same_id_bounded_gaps": 154,
+          "mixed_predicted_ids": 3,
+          "gt_frames_on_mixed_ids": 203,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 2988,
+          "identity_mixing_details": {
+            "26": [
+              58,
+              49
+            ],
+            "10": [
+              68,
+              69
+            ],
+            "287": [
+              61,
+              44
+            ]
+          }
+        },
+        "0.7": {
+          "matched_gt_boxes": 9967,
+          "coverage": 0.7138150827186135,
+          "unmatched_gt_boxes": 3996,
+          "unmatched_with_high_detection": 542,
+          "id_changes_all_runs": 91,
+          "stable_id_changes": 31,
+          "bounded_output_gaps": 325,
+          "same_id_bounded_gaps": 275,
+          "mixed_predicted_ids": 1,
+          "gt_frames_on_mixed_ids": 101,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 4357,
+          "identity_mixing_details": {
+            "10": [
+              68,
+              69
+            ]
+          }
+        }
+      },
+      "cohorts": {
+        "fixed_detector_events": {
+          "post_unstable_or_missing": 9,
+          "pre_unstable_or_missing": 9,
+          "retained_clean": 8
+        },
+        "fixed_baseline_failure_events": {
+          "changed_id": 55
+        }
+      }
+    },
+    {
+      "config": "geometry",
+      "label": "B \u53ea\u4fee\u6b63\u6846\u5750\u6807",
+      "metrics": {
+        "0.3": {
+          "matched_gt_boxes": 11491,
+          "coverage": 0.8229606818019051,
+          "unmatched_gt_boxes": 2472,
+          "unmatched_with_high_detection": 317,
+          "id_changes_all_runs": 153,
+          "stable_id_changes": 33,
+          "bounded_output_gaps": 285,
+          "same_id_bounded_gaps": 231,
+          "mixed_predicted_ids": 6,
+          "gt_frames_on_mixed_ids": 1358,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 2852,
+          "identity_mixing_details": {
+            "12": [
+              69,
+              68
+            ],
+            "152": [
+              76,
+              1
+            ],
+            "206": [
+              48,
+              49
+            ],
+            "277": [
+              3,
+              44
+            ],
+            "359": [
+              58,
+              3
+            ],
+            "241": [
+              54,
+              55
+            ]
+          }
+        },
+        "0.5": {
+          "matched_gt_boxes": 11446,
+          "coverage": 0.8197378786793669,
+          "unmatched_gt_boxes": 2517,
+          "unmatched_with_high_detection": 264,
+          "id_changes_all_runs": 132,
+          "stable_id_changes": 32,
+          "bounded_output_gaps": 289,
+          "same_id_bounded_gaps": 241,
+          "mixed_predicted_ids": 6,
+          "gt_frames_on_mixed_ids": 1355,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 2886,
+          "identity_mixing_details": {
+            "12": [
+              69,
+              68
+            ],
+            "152": [
+              76,
+              1
+            ],
+            "206": [
+              48,
+              49
+            ],
+            "277": [
+              3,
+              44
+            ],
+            "359": [
+              58,
+              3
+            ],
+            "241": [
+              54,
+              55
+            ]
+          }
+        },
+        "0.7": {
+          "matched_gt_boxes": 11200,
+          "coverage": 0.8021198882761584,
+          "unmatched_gt_boxes": 2763,
+          "unmatched_with_high_detection": 359,
+          "id_changes_all_runs": 87,
+          "stable_id_changes": 25,
+          "bounded_output_gaps": 306,
+          "same_id_bounded_gaps": 260,
+          "mixed_predicted_ids": 4,
+          "gt_frames_on_mixed_ids": 859,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 3106,
+          "identity_mixing_details": {
+            "12": [
+              69,
+              68
+            ],
+            "206": [
+              48,
+              49
+            ],
+            "277": [
+              3,
+              44
+            ],
+            "241": [
+              54,
+              55
+            ]
+          }
+        }
+      },
+      "cohorts": {
+        "fixed_detector_events": {
+          "post_unstable_or_missing": 4,
+          "pre_unstable_or_missing": 11,
+          "retained_clean": 9,
+          "changed_id": 2
+        },
+        "fixed_baseline_failure_events": {
+          "pre_unstable_or_missing": 11,
+          "changed_id": 14,
+          "retained_clean": 29,
+          "post_unstable_or_missing": 1
+        }
+      }
+    },
+    {
+      "config": "ideal_gt",
+      "label": "C \u7406\u60f3GT\u89c2\u6d4b",
+      "metrics": {
+        "0.3": {
+          "matched_gt_boxes": 13935,
+          "coverage": 0.9979947002793096,
+          "unmatched_gt_boxes": 28,
+          "unmatched_with_high_detection": 28,
+          "id_changes_all_runs": 0,
+          "stable_id_changes": 0,
+          "bounded_output_gaps": 0,
+          "same_id_bounded_gaps": 0,
+          "mixed_predicted_ids": 2,
+          "gt_frames_on_mixed_ids": 912,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 28,
+          "identity_mixing_details": {
+            "25": [
+              3,
+              65
+            ],
+            "29": [
+              9,
+              29
+            ]
+          }
+        },
+        "0.5": {
+          "matched_gt_boxes": 13932,
+          "coverage": 0.9977798467378071,
+          "unmatched_gt_boxes": 31,
+          "unmatched_with_high_detection": 31,
+          "id_changes_all_runs": 0,
+          "stable_id_changes": 0,
+          "bounded_output_gaps": 0,
+          "same_id_bounded_gaps": 0,
+          "mixed_predicted_ids": 2,
+          "gt_frames_on_mixed_ids": 912,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 31,
+          "identity_mixing_details": {
+            "25": [
+              3,
+              65
+            ],
+            "29": [
+              9,
+              29
+            ]
+          }
+        },
+        "0.7": {
+          "matched_gt_boxes": 13896,
+          "coverage": 0.9952016042397765,
+          "unmatched_gt_boxes": 67,
+          "unmatched_with_high_detection": 67,
+          "id_changes_all_runs": 0,
+          "stable_id_changes": 0,
+          "bounded_output_gaps": 4,
+          "same_id_bounded_gaps": 4,
+          "mixed_predicted_ids": 2,
+          "gt_frames_on_mixed_ids": 912,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 71,
+          "identity_mixing_details": {
+            "25": [
+              3,
+              65
+            ],
+            "29": [
+              9,
+              29
+            ]
+          }
+        }
+      },
+      "cohorts": {
+        "fixed_detector_events": {
+          "retained_clean": 26
+        },
+        "fixed_baseline_failure_events": {
+          "retained_clean": 55
+        }
+      }
+    },
+    {
+      "config": "geometry_confidence",
+      "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u63d0\u9ad8\u5df2\u6709\u5206\u6570",
+      "metrics": {
+        "0.3": {
+          "matched_gt_boxes": 12892,
+          "coverage": 0.9232972856835924,
+          "unmatched_gt_boxes": 1071,
+          "unmatched_with_high_detection": 29,
+          "id_changes_all_runs": 15,
+          "stable_id_changes": 7,
+          "bounded_output_gaps": 143,
+          "same_id_bounded_gaps": 131,
+          "mixed_predicted_ids": 4,
+          "gt_frames_on_mixed_ids": 1027,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 1215,
+          "identity_mixing_details": {
+            "30": [
+              1,
+              76
+            ],
+            "138": [
+              44,
+              3
+            ],
+            "265": [
+              58,
+              49
+            ],
+            "466": [
+              9,
+              55
+            ]
+          }
+        },
+        "0.5": {
+          "matched_gt_boxes": 12880,
+          "coverage": 0.9224378715175822,
+          "unmatched_gt_boxes": 1083,
+          "unmatched_with_high_detection": 41,
+          "id_changes_all_runs": 15,
+          "stable_id_changes": 7,
+          "bounded_output_gaps": 143,
+          "same_id_bounded_gaps": 131,
+          "mixed_predicted_ids": 4,
+          "gt_frames_on_mixed_ids": 1027,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 1227,
+          "identity_mixing_details": {
+            "30": [
+              1,
+              76
+            ],
+            "138": [
+              44,
+              3
+            ],
+            "265": [
+              58,
+              49
+            ],
+            "466": [
+              9,
+              55
+            ]
+          }
+        },
+        "0.7": {
+          "matched_gt_boxes": 12734,
+          "coverage": 0.9119816658311252,
+          "unmatched_gt_boxes": 1229,
+          "unmatched_with_high_detection": 187,
+          "id_changes_all_runs": 15,
+          "stable_id_changes": 6,
+          "bounded_output_gaps": 142,
+          "same_id_bounded_gaps": 130,
+          "mixed_predicted_ids": 4,
+          "gt_frames_on_mixed_ids": 1022,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 1372,
+          "identity_mixing_details": {
+            "30": [
+              1,
+              76
+            ],
+            "138": [
+              44,
+              3
+            ],
+            "265": [
+              58,
+              49
+            ],
+            "466": [
+              9,
+              55
+            ]
+          }
+        }
+      },
+      "cohorts": {
+        "fixed_detector_events": {
+          "retained_clean": 23,
+          "pre_unstable_or_missing": 1,
+          "changed_id": 1,
+          "post_unstable_or_missing": 1
+        },
+        "fixed_baseline_failure_events": {
+          "changed_id": 5,
+          "retained_clean": 49,
+          "pre_unstable_or_missing": 1
+        }
+      }
+    },
+    {
+      "config": "geometry_complete",
+      "label": "\u8f85\u52a9\uff1a\u4fee\u6846\uff0b\u8865\u5145\u7f3a\u5931\u89c2\u6d4b",
+      "metrics": {
+        "0.3": {
+          "matched_gt_boxes": 12603,
+          "coverage": 0.9025997278521808,
+          "unmatched_gt_boxes": 1360,
+          "unmatched_with_high_detection": 247,
+          "id_changes_all_runs": 146,
+          "stable_id_changes": 22,
+          "bounded_output_gaps": 418,
+          "same_id_bounded_gaps": 381,
+          "mixed_predicted_ids": 5,
+          "gt_frames_on_mixed_ids": 1342,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 1886,
+          "identity_mixing_details": {
+            "26": [
+              58,
+              49,
+              3
+            ],
+            "28": [
+              76,
+              1
+            ],
+            "149": [
+              44,
+              3
+            ],
+            "363": [
+              44,
+              61
+            ],
+            "240": [
+              54,
+              55
+            ]
+          }
+        },
+        "0.5": {
+          "matched_gt_boxes": 12557,
+          "coverage": 0.8993053068824751,
+          "unmatched_gt_boxes": 1406,
+          "unmatched_with_high_detection": 197,
+          "id_changes_all_runs": 116,
+          "stable_id_changes": 20,
+          "bounded_output_gaps": 424,
+          "same_id_bounded_gaps": 395,
+          "mixed_predicted_ids": 4,
+          "gt_frames_on_mixed_ids": 1064,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 1916,
+          "identity_mixing_details": {
+            "26": [
+              58,
+              49,
+              3
+            ],
+            "28": [
+              76,
+              1
+            ],
+            "149": [
+              44,
+              3
+            ],
+            "240": [
+              54,
+              55
+            ]
+          }
+        },
+        "0.7": {
+          "matched_gt_boxes": 12306,
+          "coverage": 0.8813292272434291,
+          "unmatched_gt_boxes": 1657,
+          "unmatched_with_high_detection": 295,
+          "id_changes_all_runs": 69,
+          "stable_id_changes": 13,
+          "bounded_output_gaps": 445,
+          "same_id_bounded_gaps": 418,
+          "mixed_predicted_ids": 3,
+          "gt_frames_on_mixed_ids": 772,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 2143,
+          "identity_mixing_details": {
+            "26": [
+              58,
+              49
+            ],
+            "149": [
+              44,
+              3
+            ],
+            "240": [
+              54,
+              55
+            ]
+          }
+        }
+      },
+      "cohorts": {
+        "fixed_detector_events": {
+          "retained_clean": 17,
+          "post_unstable_or_missing": 1,
+          "pre_unstable_or_missing": 8
+        },
+        "fixed_baseline_failure_events": {
+          "pre_unstable_or_missing": 11,
+          "changed_id": 8,
+          "retained_clean": 35,
+          "post_unstable_or_missing": 1
+        }
+      }
+    },
+    {
+      "config": "geometry_gate05",
+      "label": "\u654f\u611f\u6027\uff1a\u53ea\u4fee\u6846\uff0c\u7ed1\u5b9aIoU\u22650.5",
+      "metrics": {
+        "0.3": {
+          "matched_gt_boxes": 11477,
+          "coverage": 0.8219580319415598,
+          "unmatched_gt_boxes": 2486,
+          "unmatched_with_high_detection": 335,
+          "id_changes_all_runs": 197,
+          "stable_id_changes": 37,
+          "bounded_output_gaps": 257,
+          "same_id_bounded_gaps": 192,
+          "mixed_predicted_ids": 8,
+          "gt_frames_on_mixed_ids": 1605,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 2871,
+          "identity_mixing_details": {
+            "162": [
+              76,
+              1
+            ],
+            "174": [
+              53,
+              51
+            ],
+            "220": [
+              48,
+              49
+            ],
+            "278": [
+              44,
+              3,
+              61
+            ],
+            "366": [
+              58,
+              3
+            ],
+            "254": [
+              54,
+              55
+            ],
+            "490": [
+              61,
+              44
+            ],
+            "569": [
+              48,
+              51
+            ]
+          }
+        },
+        "0.5": {
+          "matched_gt_boxes": 11324,
+          "coverage": 0.8110005013249302,
+          "unmatched_gt_boxes": 2639,
+          "unmatched_with_high_detection": 257,
+          "id_changes_all_runs": 157,
+          "stable_id_changes": 30,
+          "bounded_output_gaps": 246,
+          "same_id_bounded_gaps": 193,
+          "mixed_predicted_ids": 7,
+          "gt_frames_on_mixed_ids": 1538,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 2985,
+          "identity_mixing_details": {
+            "162": [
+              76,
+              1
+            ],
+            "174": [
+              53,
+              51
+            ],
+            "220": [
+              48,
+              49
+            ],
+            "366": [
+              58,
+              3
+            ],
+            "254": [
+              54,
+              55
+            ],
+            "490": [
+              61,
+              44
+            ],
+            "569": [
+              48,
+              51
+            ]
+          }
+        },
+        "0.7": {
+          "matched_gt_boxes": 11061,
+          "coverage": 0.792165007519874,
+          "unmatched_gt_boxes": 2902,
+          "unmatched_with_high_detection": 347,
+          "id_changes_all_runs": 92,
+          "stable_id_changes": 24,
+          "bounded_output_gaps": 264,
+          "same_id_bounded_gaps": 219,
+          "mixed_predicted_ids": 4,
+          "gt_frames_on_mixed_ids": 993,
+          "adjacent_gt_links": 13907,
+          "failed_adjacent_links": 3209,
+          "identity_mixing_details": {
+            "174": [
+              53,
+              51
+            ],
+            "220": [
+              48,
+              49
+            ],
+            "254": [
+              54,
+              55
+            ],
+            "569": [
+              48,
+              51
+            ]
+          }
+        }
+      },
+      "cohorts": {
+        "fixed_detector_events": {
+          "post_unstable_or_missing": 6,
+          "pre_unstable_or_missing": 11,
+          "retained_clean": 7,
+          "changed_id": 2
+        },
+        "fixed_baseline_failure_events": {
+          "changed_id": 16,
+          "pre_unstable_or_missing": 13,
+          "retained_clean": 24,
+          "post_unstable_or_missing": 2
+        }
+      }
+    }
+  ],
+  "fixed_cohort_sizes": {
+    "fixed_detector_events": 26,
+    "fixed_baseline_failure_events": 55
+  },
+  "selected_cases": [
+    {
+      "config": "original",
+      "event": 1,
+      "gt_id": 4,
+      "before": 32,
+      "after": 114,
+      "gap_frames": 81,
+      "pre_id": 11,
+      "post_id": 358,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "original",
+      "event": 2,
+      "gt_id": 32,
+      "before": 331,
+      "after": 333,
+      "gap_frames": 1,
+      "pre_id": 712,
+      "post_id": 924,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "original",
+      "event": 3,
+      "gt_id": 53,
+      "before": 140,
+      "after": 184,
+      "gap_frames": 43,
+      "pre_id": 462,
+      "post_id": 662,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "geometry",
+      "event": 1,
+      "gt_id": 4,
+      "before": 32,
+      "after": 114,
+      "gap_frames": 81,
+      "pre_id": 11,
+      "post_id": 344,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "geometry",
+      "event": 2,
+      "gt_id": 32,
+      "before": 331,
+      "after": 333,
+      "gap_frames": 1,
+      "pre_id": 0,
+      "post_id": 0,
+      "other_gt_matches": 0,
+      "status": "pre_unstable_or_missing"
+    },
+    {
+      "config": "geometry",
+      "event": 3,
+      "gt_id": 53,
+      "before": 140,
+      "after": 184,
+      "gap_frames": 43,
+      "pre_id": 43,
+      "post_id": 601,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "ideal_gt",
+      "event": 1,
+      "gt_id": 4,
+      "before": 32,
+      "after": 114,
+      "gap_frames": 81,
+      "pre_id": 2,
+      "post_id": 2,
+      "other_gt_matches": 0,
+      "status": "retained_clean"
+    },
+    {
+      "config": "ideal_gt",
+      "event": 2,
+      "gt_id": 32,
+      "before": 331,
+      "after": 333,
+      "gap_frames": 1,
+      "pre_id": 34,
+      "post_id": 34,
+      "other_gt_matches": 0,
+      "status": "retained_clean"
+    },
+    {
+      "config": "ideal_gt",
+      "event": 3,
+      "gt_id": 53,
+      "before": 140,
+      "after": 184,
+      "gap_frames": 43,
+      "pre_id": 8,
+      "post_id": 8,
+      "other_gt_matches": 0,
+      "status": "retained_clean"
+    },
+    {
+      "config": "geometry_confidence",
+      "event": 1,
+      "gt_id": 4,
+      "before": 32,
+      "after": 114,
+      "gap_frames": 81,
+      "pre_id": 11,
+      "post_id": 252,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "geometry_confidence",
+      "event": 2,
+      "gt_id": 32,
+      "before": 331,
+      "after": 333,
+      "gap_frames": 1,
+      "pre_id": 584,
+      "post_id": 584,
+      "other_gt_matches": 0,
+      "status": "retained_clean"
+    },
+    {
+      "config": "geometry_confidence",
+      "event": 3,
+      "gt_id": 53,
+      "before": 140,
+      "after": 184,
+      "gap_frames": 43,
+      "pre_id": 27,
+      "post_id": 27,
+      "other_gt_matches": 0,
+      "status": "retained_clean"
+    },
+    {
+      "config": "geometry_complete",
+      "event": 1,
+      "gt_id": 4,
+      "before": 32,
+      "after": 114,
+      "gap_frames": 81,
+      "pre_id": 11,
+      "post_id": 11,
+      "other_gt_matches": 0,
+      "status": "retained_clean"
+    },
+    {
+      "config": "geometry_complete",
+      "event": 2,
+      "gt_id": 32,
+      "before": 331,
+      "after": 333,
+      "gap_frames": 1,
+      "pre_id": 0,
+      "post_id": 0,
+      "other_gt_matches": 0,
+      "status": "pre_unstable_or_missing"
+    },
+    {
+      "config": "geometry_complete",
+      "event": 3,
+      "gt_id": 53,
+      "before": 140,
+      "after": 184,
+      "gap_frames": 43,
+      "pre_id": 48,
+      "post_id": 574,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "geometry_gate05",
+      "event": 1,
+      "gt_id": 4,
+      "before": 32,
+      "after": 114,
+      "gap_frames": 81,
+      "pre_id": 11,
+      "post_id": 349,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    },
+    {
+      "config": "geometry_gate05",
+      "event": 2,
+      "gt_id": 32,
+      "before": 331,
+      "after": 333,
+      "gap_frames": 1,
+      "pre_id": 0,
+      "post_id": 0,
+      "other_gt_matches": 0,
+      "status": "pre_unstable_or_missing"
+    },
+    {
+      "config": "geometry_gate05",
+      "event": 3,
+      "gt_id": 53,
+      "before": 140,
+      "after": 184,
+      "gap_frames": 43,
+      "pre_id": 311,
+      "post_id": 610,
+      "other_gt_matches": 0,
+      "status": "changed_id"
+    }
+  ]
+}

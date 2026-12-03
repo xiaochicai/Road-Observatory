@@ -6,7 +6,6 @@ import os
 import time
 from collections import defaultdict, deque
 from pathlib import Path
-from types import SimpleNamespace
 
 os.environ.setdefault('YOLO_CONFIG_DIR', str(Path(__file__).resolve().parents[1] / '.local' / 'ultralytics'))
 os.environ.setdefault('MPLCONFIGDIR', str(Path(__file__).resolve().parents[1] / '.local' / 'matplotlib'))
@@ -16,9 +15,7 @@ import numpy as np
 import torch
 import ultralytics
 from ultralytics import YOLO
-from ultralytics.engine.results import Results
-from ultralytics.trackers.byte_tracker import BYTETracker
-from ultralytics.utils import YAML
+from tracking_pipeline import DETECTOR_DEFAULTS, TRACKERS, TRACK_FIELDS, Tracker, detect, track_rows
 
 
 def main():
@@ -27,7 +24,7 @@ def main():
     p.add_argument('--sequence', default='M1306')
     p.add_argument('--frames', type=int, default=600)
     p.add_argument('--model', default='models/yolo11s.pt')
-    p.add_argument('--imgsz', type=int, default=960)
+    p.add_argument('--imgsz', type=int, default=DETECTOR_DEFAULTS["imgsz"])
     p.add_argument('--out', type=Path, default=Path('results/demo'))
     args = p.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
@@ -42,20 +39,11 @@ def main():
     cached = []
     start = time.perf_counter()
     for index, path in enumerate(paths):
-        result = model.predict(str(path), imgsz=args.imgsz, conf=0.1, iou=0.7,
-                               classes=[2, 5, 7], device=0, verbose=False)[0]
-        cached.append(result.boxes.data.cpu().numpy())
+        cached.append(detect(model, str(path), [2, 5, 7], 0, imgsz=args.imgsz))
         if (index + 1) % 100 == 0:
             print(f'Detection {index + 1}/{len(paths)}', flush=True)
     detection_seconds = time.perf_counter() - start
     np.savez_compressed(args.out / 'detections.npz', **{f'frame_{i+1}': a for i, a in enumerate(cached)})
-    config_root = Path(ultralytics.__file__).parent / 'cfg' / 'trackers'
-    methods = [('bytetrack', BYTETracker)]
-    try:
-        from ultralytics.trackers.oc_sort import OCSORT
-        methods.append(('ocsort', OCSORT))
-    except ImportError as error:
-        print(f'OC-SORT not available in this installation: {error}', flush=True)
     summary = {'sequence': args.sequence, 'frames': len(paths), 'fps': 30,
                'model': str(model_path), 'imgsz': args.imgsz, 'conf': 0.1,
                'classes': ['car', 'bus', 'truck'], 'detection_seconds': detection_seconds,
@@ -63,13 +51,13 @@ def main():
                'gpu': torch.cuda.get_device_name(0), 'torch': torch.__version__,
                'ultralytics': ultralytics.__version__, 'trackers': {},
                'limitations': 'Pretrained detector, no UAVDT fine-tuning. ByteTrack is a preliminary demo, not the planned SORT baseline. No IDF1/HOTA or recovery claim.'}
-    for name, cls in methods:
-        config = YAML.load(str(config_root / (name + '.yaml')))
-        tracker = cls(SimpleNamespace(**config))
+    for name in TRACKERS:
+        tracker = Tracker(name)
         history = defaultdict(lambda: deque(maxlen=30))
         writer = None
         unique = set()
         rows = []
+        standard_rows = []
         started = time.perf_counter()
         for index, (path, boxes) in enumerate(zip(paths, cached)):
             frame = cv2.imread(str(path))
@@ -80,8 +68,8 @@ def main():
                 writer = cv2.VideoWriter(str(args.out / f'{name}.mp4'), cv2.VideoWriter_fourcc(*'mp4v'), 30, (w, h))
                 if not writer.isOpened():
                     raise RuntimeError('Video writer failed')
-            result = Results(frame, str(path), model.names, boxes=boxes)
-            tracks = tracker.update(result.boxes.cpu().numpy(), frame)
+            tracks = tracker.update(boxes, frame)
+            standard_rows.extend(track_rows(tracker, tracks, boxes, index + 1, 30, model.names, name))
             for track in tracks:
                 x1, y1, x2, y2, ident, score, category = track[:7]
                 ident = int(ident)
@@ -102,7 +90,10 @@ def main():
         writer.release()
         with (args.out / f'{name}_tracks.csv').open('w', newline='') as handle:
             csv.writer(handle).writerows([['frame','id','left','top','width','height','score','coco_class']] + rows)
+        with (args.out / f'{name}_tracks_standard.csv').open('w', newline='', encoding='utf-8') as handle:
+            csv.writer(handle).writerows([TRACK_FIELDS, *standard_rows])
         summary['trackers'][name] = {'unique_predicted_ids': len(unique), 'track_rows': len(rows),
+                                     'config': tracker.config,
                                      'tracking_render_seconds': time.perf_counter()-started}
         print(f'{name}: {len(unique)} unique predicted IDs (not a vehicle count)', flush=True)
     (args.out / 'summary.json').write_text(json.dumps(summary, indent=2), encoding='utf-8')

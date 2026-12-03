@@ -1,0 +1,82 @@
+{
+  "data_root": "D:\\BU\\601\\Datasets",
+  "model": "D:\\BU\\601\\EC601-Project\\models\\yolo11s.pt",
+  "model_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "trackeval": "1.3.0",
+  "ultralytics": "8.4.176",
+  "torch": "2.11.0+cu128",
+  "python": "3.14.7",
+  "system": "Windows-10-10.0.19045-SP0",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "detector": {
+    "imgsz": 960,
+    "conf": 0.1,
+    "iou": 0.7,
+    "classes": [
+      2,
+      5,
+      7
+    ]
+  },
+  "sequences": {
+    "M0801": {
+      "frames": 298,
+      "detection_seconds": null,
+      "gt_sha256": "927d9253dc647544b74af505e209906f741869244430889e7d3ee7a0db032ab9",
+      "ignore_sha256": null,
+      "cache_sha256": "1064aa7a79162f9e9195c9b26a67a3dc6f576a0541a825b75c1e351ef8cd7768"
+    },
+    "M1401": {
+      "frames": 1050,
+      "detection_seconds": null,
+      "gt_sha256": "eb2b8fe6248503cc825c7e64053259fe74abc71ec4d758d770534e43a235f224",
+      "ignore_sha256": "98a9ac9f3066a3c001b45efa7a33d1c0370e5bdbc0d4ba74c94f47c098f3eef0",
+      "cache_sha256": "89983ac2afa2bd3ec2562bde93b768a0333bf931236fdb85c9ff0852b3639766"
+    }
+  },
+  "tracker_configs": {
+    "bytetrack": {
+      "tracker_type": "bytetrack",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true
+    },
+    "ocsort": {
+      "tracker_type": "ocsort",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true,
+      "delta_t": 3,
+      "inertia": 0.2,
+      "use_byte": false
+    },
+    "tracktrack": {
+      "tracker_type": "tracktrack",
+      "track_high_thresh": 0.6,
+      "track_low_thresh": 0.25,
+      "new_track_thresh": 0.7,
+      "track_buffer": 30,
+      "match_thresh": 0.7,
+      "lost_match_thr": 0.0,
+      "iou_weight": 0.5,
+      "reid_weight": 0.5,
+      "conf_weight": 0.1,
+      "angle_weight": 0.05,
+      "penalty_p": 0.2,
+      "penalty_q": 0.4,
+      "reduce_step": 0.05,
+      "tai_thr": 0.55,
+      "min_track_len": 3,
+      "gmc_method": "sparseOptFlow",
+      "with_reid": false,
+      "model": "auto"
+    }
+  },
+  "cache_source": "work\\phase3\\run"
+}

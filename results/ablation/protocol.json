@@ -1,0 +1,54 @@
+{
+  "sequence": "M1306",
+  "frames": 600,
+  "gt_boxes": 13963,
+  "gt_ids": 52,
+  "factors": {
+    "use_byte": [
+      false,
+      true
+    ],
+    "track_buffer": [
+      30,
+      60,
+      90
+    ]
+  },
+  "fixed_parameters": {
+    "tracker_type": "ocsort",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "delta_t": 3,
+    "inertia": 0.2
+  },
+  "thresholds": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "primary_iou": 0.5,
+  "stable_segment_min_frames": 3,
+  "detector_cohort": "Continuous valid GT; >=3 consecutive frames without high (>=0.25) matched detection, flanked immediately by >=3 high-matched frames each side. Built before tracker runs; same cohort for all configs.",
+  "baseline_failure_cohort": "Original OC-SORT stable ID changes, continuous GT, pre/post 3-frame anchor windows; retrospective failure rescue, not overall recovery rate.",
+  "primary_readout": [
+    "unmatched_gt_boxes",
+    "stable_id_changes",
+    "failed_adjacent_links"
+  ],
+  "guardrail": "mixed_predicted_ids: same predicted ID matched to >=2 GT IDs with >=3 frames per GT. Diagnostic, not confirmed wrong merges.",
+  "causal_scope": "Controlled software intervention on this fixed training clip; not evidence of held-out generalization.",
+  "input_sha256": {
+    "detections": "14b7f1f813808b07db32ad880ef4ec8a4dab56e6bed38a159b4d9b8dc72ee4fc",
+    "gt": "d10fde90d313df6b7b63dbd11a6cb15c92b98c3a2450789e59a96529a5e02b36",
+    "original_ocsort_tracks": "9a8e22432b848c3049475d5af331ae7dfc22a5e86db031929b365f9208a58fe9",
+    "baseline_failure_events": "d2a3350a324fd8e2e6eed2a12d1c8a398d7cf382bcc5b30a81091634ac58f0ae"
+  },
+  "ultralytics": "8.4.176",
+  "implementation_sha256": {
+    "oc_sort.py": "f0753118dda372e41462d09c79f0ff52015915b336b0297a8dc2d1d1c9593ee8",
+    "byte_tracker.py": "1ecbf425bab3fa047106efd77aab4ff5a67b7ad47417cf1e4422fec022e47b09"
+  }
+}

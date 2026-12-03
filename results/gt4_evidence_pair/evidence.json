@@ -1,0 +1,55 @@
+{
+  "sequence": "M1306",
+  "gt_id": 4,
+  "config": "OC-SORT, use_byte=False, track_buffer=90",
+  "image_origin": "Original dataset pixels, same crop and scale in both figures. Analytical overlays only.",
+  "crop_xyxy": [
+    730,
+    130,
+    980,
+    300
+  ],
+  "frames": [
+    {
+      "frame": 72,
+      "source": "D:\\BU\\601\\Datasets\\UAV-benchmark-M\\M1306\\img000072.jpg",
+      "gt_box": [
+        849.0,
+        191.0,
+        889.0,
+        212.0
+      ],
+      "max_iou_any_cached_detection": 0.0
+    },
+    {
+      "frame": 114,
+      "source": "D:\\BU\\601\\Datasets\\UAV-benchmark-M\\M1306\\img000114.jpg",
+      "gt_box": [
+        781.0,
+        204.0,
+        822.0,
+        225.0
+      ],
+      "max_iou_any_cached_detection": 0.7770709823385324,
+      "detection_box": [
+        780.1371459960938,
+        199.28945922851562,
+        820.853271484375,
+        224.8789825439453
+      ],
+      "detection_score": 0.40334352850914,
+      "old_prediction_box": [
+        838.1075645891661,
+        191.1970336540554,
+        873.7019934734288,
+        210.36246602811264
+      ],
+      "old_track_id": 11,
+      "new_track_id": 351,
+      "old_track_state": "lost",
+      "old_track_last_observed_frame": 32,
+      "association_cost": 1.0215413570404053,
+      "match_threshold": 0.8
+    }
+  ]
+}

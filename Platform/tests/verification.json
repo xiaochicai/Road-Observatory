@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9bbb11f6-6bd3-482c-92c9-3d2b60ef0bde",
+    "tracker": "bytetrack",
+    "stats": {
+      "classes": {
+        "bus": 2,
+        "car": 52,
+        "truck": 5
+      },
+      "device": "NVIDIA GeForce RTX 3060",
+      "duration_seconds": 3.0,
+      "fps": 30.0,
+      "frames": 90,
+      "model": "YOLO11s · 预训练",
+      "note": "累计追踪 ID 数并非真实独立车辆数，遮挡和镜头运动可能造成重复计数；输出视频不含音频。",
+      "processing_seconds": 5.31,
+      "tracker": "bytetrack",
+      "unique_tracks": 59
+    }
+  },
+  {
+    "id": "2570ab81-d720-4f03-8f09-74f6e15b21c1",
+    "tracker": "ocsort",
+    "stats": {
+      "classes": {
+        "bus": 2,
+        "car": 54,
+        "truck": 8
+      },
+      "device": "NVIDIA GeForce RTX 3060",
+      "duration_seconds": 3.0,
+      "fps": 30.0,
+      "frames": 90,
+      "model": "YOLO11s · 预训练",
+      "note": "累计追踪 ID 数并非真实独立车辆数，遮挡和镜头运动可能造成重复计数；输出视频不含音频。",
+      "processing_seconds": 3.12,
+      "tracker": "ocsort",
+      "unique_tracks": 64
+    }
+  }
+]

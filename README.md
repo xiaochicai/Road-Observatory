@@ -1,50 +1,34 @@
-# EC601 Project
+# EC601 Project — UAV Vehicle Tracking and Traffic Analytics
 
-## Motion-Based Vehicle Re-Association After Occlusion
+A Windows web app and research project for tracking vehicles in UAV video. The platform combines YOLO11s with ByteTrack, OC-SORT, or TrackTrack and exports annotated video, trajectories, and traffic summaries. The experiments compare trackers on shared detections and examine identity recovery after occlusion.
 
-This individual project investigates vehicle identity recovery after temporary occlusion in UAV road videos. It compares SORT and OC-SORT using identical YOLO detections and evaluates both aggregate identity consistency and recovery on selected occlusion events.
+## Start the platform
 
-**Owner:** Xiaochi Cai · [xiaochicai](https://github.com/xiaochicai)  
-**Contact:** xccai32@bu.edu
+1. Use Windows x64, Python 3.14, and an NVIDIA driver compatible with CUDA 12.8. From the repository root, install the pinned dependencies.
 
-## Sprint 1 Materials
+   ```powershell
+   py -3.14 -m venv Platform/.venv
+   .\Platform\.venv\Scripts\python.exe -m pip install --extra-index-url https://download.pytorch.org/whl/cu128 -r Platform/requirements.lock.txt
+   ```
 
-- [Sprint plan](SPRINT1.md): scope, user stories, feasibility, tools, evaluation, schedule, related work, and potential harm.
-- [Working agreement](TEAM.md): ownership, weekly cadence, contact, and staff access status.
-- [Relevant BU faculty](docs/FACULTY.md): research connections and specific questions.
-- [Initial data feasibility check](docs/FEASIBILITY.md): verified inventory, annotation preview, and reproducible check commands.
-- [Initial tracking demo](docs/DEMO.md): pretrained YOLO11s with ByteTrack and OC-SORT on shared detections.
-- [Current Sprint 1 presentation](prensentation/EC601_Sprint1_Audience.pptx): seven slides with an embedded comparison video and actual prediction screenshots.
-- [Speaker notes](docs/presentation/Speaker_Notes.md): the five-minute presentation script.
+2. Download the [MariaDB 11.4.5 Windows x64 ZIP](https://archive.mariadb.org/mariadb-11.4.5/winx64-packages/mariadb-11.4.5-winx64.zip). Extract it into Platform/runtime so that Platform/runtime/mariadb-11.4.5-winx64/bin/mariadbd.exe exists.
+3. Save the official [YOLO11s checkpoint](https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11s.pt) as Platform/models/yolo11s.pt. The checkpoint used here has SHA-256 85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5.
+4. Run .\Platform\start.cmd and open http://127.0.0.1:8765/. The first launch initializes a local database. In **New task**, upload a video and choose a model and tracker. Completed exports are in **Results**.
 
-The GitHub Projects board and two-model AI review log are not yet available. Add their links here once they exist. Earlier planning documents in `docs/` are supporting materials; `SPRINT1.md` defines the current sprint scope.
+## Add a model or tracker
 
-## Data and Current Status
+Open **Models and trackers → Import a new resource**.
 
-UAVDT-Benchmark-M is the selected primary data source. Download the image sequences, DET/MOT annotations and toolkit, and sequence attributes from the [official UAVDT page](https://sites.google.com/view/daweidu/projects/uavdt). Prioritize low-altitude road sequences after inspecting the attributes and identities.
+- **Model** — Choose YOLO model weights and upload a trusted YOLO detection checkpoint (.pt). Select it in **New task**. The first run validates model loading and supported vehicle classes.
+- **Tracker** — Choose Tracker file and upload a .py or .zip. The upload is stored as **Pending integration**. To make a tracker selectable, integrate it into the backend and expose it in the task form. ByteTrack, OC-SORT, and TrackTrack are available out of the box.
 
-The extracted dataset and annotation-check script have been verified: 50 sequences, 40,735 frames, and 18 low-altitude sequences. A 600-frame (20-second) pretrained YOLO11s demo runs on the RTX 3060 with ByteTrack and OC-SORT, using identical cached detections. See the demo report for results and reproduction. Natural-occlusion events still require manual inspection; SORT and formal evaluation are pending. No detector fine-tuning has been performed.
+## Reproduce the experiments
 
-## Computing and Reproduction
-
-The planned platform is a local desktop with an NVIDIA RTX 3060 (12 GB VRAM) and Intel i7-9700K. A small pretrained YOLO model will be used first; fine-tuning depends on detection quality and a short resource trial.
-
-The demo was verified on Windows with Python 3.14, CUDA PyTorch, and the dependencies in `requirements-demo.txt`. The local `.venv` is configured for VS Code. To reproduce in a new environment:
+Download the images and DET/MOT annotations from the [official UAVDT site](https://sites.google.com/view/daweidu/projects/uavdt). Put the extracted UAV-benchmark-M and UAV-benchmark-MOTD_v1.0 directories under the same data root. From the repository root, use the platform environment and bundled Tracker implementations.
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements-demo.txt
-.venv\Scripts\python.exe scripts\run_demo.py --data-root "D:/BU/601/Datasets" --frames 600
+$env:PYTHONPATH = (Resolve-Path .\Platform\vendor).Path
+.\Platform\.venv\Scripts\python.exe scripts/run_demo.py --data-root "C:\path\to\UAVDT" --model Platform/models/yolo11s.pt --frames 600
 ```
 
-Place the official YOLO11s checkpoint at `models/yolo11s.pt`, or allow the framework to download it on first use. The current environment passes `pip check`; an independent clean-machine installation remains untested. Store bulk datasets locally rather than in Git. Do not commit credentials; provide `.env.example` only if credentials are needed.
-
-## Development
-
-Track the five user stories as assigned issues on a **To do / Doing / Done** board. Use a branch and pull request for each story. Clarify the course's teammate-review and independent reproduction requirements for this individual project with the instructor.
-
-## Confirmed Definition
-
-For traffic analysts who need continuous vehicle tracks from UAV video, this project is a re-association study that evaluates identity recovery after occlusion using observation-based motion cues, unlike a constant-velocity baseline.
-
-The current wording preserves the original research direction. The five canonical user stories are in [User_Stories.md](docs/User_Stories.md); SPRINT1.md uses the same wording and sprint criteria. The presentation shows stories 1, 3, and 5. Historical decks in `prensentation/archive/` are not current submission versions.
+See the [benchmark commands](docs/BENCHMARK.md), [experiment report](docs/EXPERIMENT_REPORT.md), and [final project report](prensentation/final/EC601_Final_Report.pdf). The [Sprint 1 plan](SPRINT1.md) records the original scope. Local datasets, weights, database files, and generated caches stay outside Git.

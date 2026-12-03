@@ -1,0 +1,855 @@
+[
+  {
+    "config": "oc_byte0_buf30",
+    "states": [
+      {
+        "frame": 31,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 31
+      },
+      {
+        "frame": 32,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 32
+      },
+      {
+        "frame": 63,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 32
+      },
+      {
+        "frame": 90,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 32
+      },
+      {
+        "frame": 100,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 32
+      },
+      {
+        "frame": 114,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 32
+      }
+    ],
+    "cost_checks": []
+  },
+  {
+    "config": "oc_byte1_buf30",
+    "states": [
+      {
+        "frame": 31,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 31
+      },
+      {
+        "frame": 32,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 32
+      },
+      {
+        "frame": 63,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 38
+      },
+      {
+        "frame": 90,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 38
+      },
+      {
+        "frame": 100,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 38
+      },
+      {
+        "frame": 114,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 38
+      }
+    ],
+    "cost_checks": []
+  },
+  {
+    "config": "oc_byte0_buf60",
+    "states": [
+      {
+        "frame": 31,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 31
+      },
+      {
+        "frame": 32,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 32
+      },
+      {
+        "frame": 63,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 32
+      },
+      {
+        "frame": 90,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 32
+      },
+      {
+        "frame": 100,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 32
+      },
+      {
+        "frame": 114,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 32
+      }
+    ],
+    "cost_checks": []
+  },
+  {
+    "config": "oc_byte1_buf60",
+    "states": [
+      {
+        "frame": 31,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 31
+      },
+      {
+        "frame": 32,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 32
+      },
+      {
+        "frame": 63,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 38
+      },
+      {
+        "frame": 90,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 38
+      },
+      {
+        "frame": 100,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 38
+      },
+      {
+        "frame": 114,
+        "old_id": 11,
+        "state": "removed",
+        "last_observed": 38
+      }
+    ],
+    "cost_checks": [
+      {
+        "frame": 95,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 23,
+        "detection_score": 0.3301045596599579,
+        "det_gt_iou": 0.5852451204102825,
+        "association_cost": 1.0684528350830078,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          866.9472594644013,
+          165.78186703850255,
+          895.2788736858948,
+          181.5867609915604
+        ],
+        "target_gt_box": [
+          812.0,
+          193.0,
+          848.0,
+          214.0
+        ]
+      },
+      {
+        "frame": 95,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 23,
+        "detection_score": 0.3301045596599579,
+        "det_gt_iou": 0.5852451204102825,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          866.9472594644013,
+          165.78186703850255,
+          895.2788736858948,
+          181.5867609915604
+        ],
+        "target_gt_box": [
+          812.0,
+          193.0,
+          848.0,
+          214.0
+        ]
+      }
+    ]
+  },
+  {
+    "config": "oc_byte0_buf90",
+    "states": [
+      {
+        "frame": 31,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 31
+      },
+      {
+        "frame": 32,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 32
+      },
+      {
+        "frame": 63,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 32
+      },
+      {
+        "frame": 90,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 32
+      },
+      {
+        "frame": 100,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 32
+      },
+      {
+        "frame": 114,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 32
+      }
+    ],
+    "cost_checks": [
+      {
+        "frame": 95,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 23,
+        "detection_score": 0.3301045596599579,
+        "det_gt_iou": 0.5852451204102825,
+        "association_cost": 1.0197200775146484,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          857.902768956774,
+          190.8489337367802,
+          893.4990048398209,
+          210.01436611083744
+        ],
+        "target_gt_box": [
+          812.0,
+          193.0,
+          848.0,
+          214.0
+        ]
+      },
+      {
+        "frame": 95,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 23,
+        "detection_score": 0.3301045596599579,
+        "det_gt_iou": 0.5852451204102825,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          857.902768956774,
+          190.8489337367802,
+          893.4990048398209,
+          210.01436611083744
+        ],
+        "target_gt_box": [
+          812.0,
+          193.0,
+          848.0,
+          214.0
+        ]
+      },
+      {
+        "frame": 102,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.2501726746559143,
+        "det_gt_iou": 0.6027753272892126,
+        "association_cost": 1.0207200050354004,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          850.6097989266027,
+          190.9771810747237,
+          886.2053690732555,
+          210.14261344878093
+        ],
+        "target_gt_box": [
+          800.0,
+          197.0,
+          839.0,
+          218.0
+        ]
+      },
+      {
+        "frame": 102,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.2501726746559143,
+        "det_gt_iou": 0.6027753272892126,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          850.6097989266027,
+          190.9771810747237,
+          886.2053690732555,
+          210.14261344878093
+        ],
+        "target_gt_box": [
+          800.0,
+          197.0,
+          839.0,
+          218.0
+        ]
+      },
+      {
+        "frame": 107,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.27179044485092163,
+        "det_gt_iou": 0.9236019873042708,
+        "association_cost": 1.0214496850967407,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          845.4005346193375,
+          191.0687863161119,
+          880.9956292399943,
+          210.23421869016914
+        ],
+        "target_gt_box": [
+          793.0,
+          200.0,
+          833.0,
+          221.0
+        ]
+      },
+      {
+        "frame": 107,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.27179044485092163,
+        "det_gt_iou": 0.9236019873042708,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          845.4005346193375,
+          191.0687863161119,
+          880.9956292399943,
+          210.23421869016914
+        ],
+        "target_gt_box": [
+          793.0,
+          200.0,
+          833.0,
+          221.0
+        ]
+      },
+      {
+        "frame": 109,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.3231322467327118,
+        "det_gt_iou": 0.8225850353472438,
+        "association_cost": 1.0212349891662598,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          843.3168288964314,
+          191.10542841266718,
+          878.9117333066899,
+          210.27086078672443
+        ],
+        "target_gt_box": [
+          790.0,
+          201.0,
+          830.0,
+          222.0
+        ]
+      },
+      {
+        "frame": 109,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.3231322467327118,
+        "det_gt_iou": 0.8225850353472438,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          843.3168288964314,
+          191.10542841266718,
+          878.9117333066899,
+          210.27086078672443
+        ],
+        "target_gt_box": [
+          790.0,
+          201.0,
+          830.0,
+          222.0
+        ]
+      },
+      {
+        "frame": 113,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.39514830708503723,
+        "det_gt_iou": 0.8085605267275725,
+        "association_cost": 1.021499514579773,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          839.1494174506192,
+          191.17871260577775,
+          874.7439414400811,
+          210.344144979835
+        ],
+        "target_gt_box": [
+          783.0,
+          203.0,
+          824.0,
+          224.0
+        ]
+      },
+      {
+        "frame": 113,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.39514830708503723,
+        "det_gt_iou": 0.8085605267275725,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          839.1494174506192,
+          191.17871260577775,
+          874.7439414400811,
+          210.344144979835
+        ],
+        "target_gt_box": [
+          783.0,
+          203.0,
+          824.0,
+          224.0
+        ]
+      },
+      {
+        "frame": 114,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.40334352850914,
+        "det_gt_iou": 0.7770730972006936,
+        "association_cost": 1.0215413570404053,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          838.1075645891661,
+          191.1970336540554,
+          873.7019934734288,
+          210.36246602811264
+        ],
+        "target_gt_box": [
+          781.0,
+          204.0,
+          822.0,
+          225.0
+        ]
+      },
+      {
+        "frame": 114,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.40334352850914,
+        "det_gt_iou": 0.7770730972006936,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          838.1075645891661,
+          191.1970336540554,
+          873.7019934734288,
+          210.36246602811264
+        ],
+        "target_gt_box": [
+          781.0,
+          204.0,
+          822.0,
+          225.0
+        ]
+      }
+    ]
+  },
+  {
+    "config": "oc_byte1_buf90",
+    "states": [
+      {
+        "frame": 31,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 31
+      },
+      {
+        "frame": 32,
+        "old_id": 11,
+        "state": "active",
+        "last_observed": 32
+      },
+      {
+        "frame": 63,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 38
+      },
+      {
+        "frame": 90,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 38
+      },
+      {
+        "frame": 100,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 38
+      },
+      {
+        "frame": 114,
+        "old_id": 11,
+        "state": "lost",
+        "last_observed": 38
+      }
+    ],
+    "cost_checks": [
+      {
+        "frame": 95,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 23,
+        "detection_score": 0.3301045596599579,
+        "det_gt_iou": 0.5852451204102825,
+        "association_cost": 1.0684528350830078,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          866.9472594644013,
+          165.78186703850255,
+          895.2788736858948,
+          181.5867609915604
+        ],
+        "target_gt_box": [
+          812.0,
+          193.0,
+          848.0,
+          214.0
+        ]
+      },
+      {
+        "frame": 95,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 23,
+        "detection_score": 0.3301045596599579,
+        "det_gt_iou": 0.5852451204102825,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          866.9472594644013,
+          165.78186703850255,
+          895.2788736858948,
+          181.5867609915604
+        ],
+        "target_gt_box": [
+          812.0,
+          193.0,
+          848.0,
+          214.0
+        ]
+      },
+      {
+        "frame": 102,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.2501726746559143,
+        "det_gt_iou": 0.6027753272892126,
+        "association_cost": 1.0694806575775146,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          860.2099434950865,
+          163.0780872974436,
+          888.5408393970349,
+          178.88298125050144
+        ],
+        "target_gt_box": [
+          800.0,
+          197.0,
+          839.0,
+          218.0
+        ]
+      },
+      {
+        "frame": 102,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.2501726746559143,
+        "det_gt_iou": 0.6027753272892126,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          860.2099434950865,
+          163.0780872974436,
+          888.5408393970349,
+          178.88298125050144
+        ],
+        "target_gt_box": [
+          800.0,
+          197.0,
+          839.0,
+          218.0
+        ]
+      },
+      {
+        "frame": 107,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.27179044485092163,
+        "det_gt_iou": 0.9236019873042708,
+        "association_cost": 1.0700043439865112,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          855.3975749455759,
+          161.14681605383007,
+          883.7279577621349,
+          176.9517100068879
+        ],
+        "target_gt_box": [
+          793.0,
+          200.0,
+          833.0,
+          221.0
+        ]
+      },
+      {
+        "frame": 107,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.27179044485092163,
+        "det_gt_iou": 0.9236019873042708,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          855.3975749455759,
+          161.14681605383007,
+          883.7279577621349,
+          176.9517100068879
+        ],
+        "target_gt_box": [
+          793.0,
+          200.0,
+          833.0,
+          221.0
+        ]
+      },
+      {
+        "frame": 109,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.3231322467327118,
+        "det_gt_iou": 0.8225850353472438,
+        "association_cost": 1.0697236061096191,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          853.4726275257717,
+          160.37430755638465,
+          881.802805108175,
+          176.1792015094425
+        ],
+        "target_gt_box": [
+          790.0,
+          201.0,
+          830.0,
+          222.0
+        ]
+      },
+      {
+        "frame": 109,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 27,
+        "detection_score": 0.3231322467327118,
+        "det_gt_iou": 0.8225850353472438,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          853.4726275257717,
+          160.37430755638465,
+          881.802805108175,
+          176.1792015094425
+        ],
+        "target_gt_box": [
+          790.0,
+          201.0,
+          830.0,
+          222.0
+        ]
+      },
+      {
+        "frame": 113,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.39514830708503723,
+        "det_gt_iou": 0.8085605267275725,
+        "association_cost": 1.0698868036270142,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          849.6227326861632,
+          158.82929056149382,
+          877.9524998002549,
+          174.63418451455166
+        ],
+        "target_gt_box": [
+          783.0,
+          203.0,
+          824.0,
+          224.0
+        ]
+      },
+      {
+        "frame": 113,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.39514830708503723,
+        "det_gt_iou": 0.8085605267275725,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          849.6227326861632,
+          158.82929056149382,
+          877.9524998002549,
+          174.63418451455166
+        ],
+        "target_gt_box": [
+          783.0,
+          203.0,
+          824.0,
+          224.0
+        ]
+      },
+      {
+        "frame": 114,
+        "stage": "motion_association",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.40334352850914,
+        "det_gt_iou": 0.7770730972006936,
+        "association_cost": 1.069881558418274,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          848.660258976261,
+          158.4430363127711,
+          876.989923473275,
+          174.24793026582896
+        ],
+        "target_gt_box": [
+          781.0,
+          204.0,
+          822.0,
+          225.0
+        ]
+      },
+      {
+        "frame": 114,
+        "stage": "last_observation_recovery",
+        "old_id": 11,
+        "detection_index": 17,
+        "detection_score": 0.40334352850914,
+        "det_gt_iou": 0.7770730972006936,
+        "association_cost": 1.0,
+        "threshold": 0.8,
+        "within_threshold": false,
+        "old_predicted_box": [
+          848.660258976261,
+          158.4430363127711,
+          876.989923473275,
+          174.24793026582896
+        ],
+        "target_gt_box": [
+          781.0,
+          204.0,
+          822.0,
+          225.0
+        ]
+      }
+    ]
+  }
+]

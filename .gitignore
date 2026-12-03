@@ -30,6 +30,8 @@ __pycache__/
 *.pth
 *.onnx
 *.engine
+*.safetensors
+*.ckpt
 
 # Reproducible intermediate results; keep JSON summaries and JPG evidence
 /results/smoke/

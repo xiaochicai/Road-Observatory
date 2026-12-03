@@ -1,0 +1,7 @@
+/.venv/
+__pycache__/
+/data/
+/runtime/
+/models/
+首次登录.txt
+tests/*.mp4

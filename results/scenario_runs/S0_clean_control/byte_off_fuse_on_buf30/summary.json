@@ -1,0 +1,74 @@
+{
+  "scenario": {
+    "name": "S0_clean_control",
+    "type": "synthetic_control",
+    "label": "\u5e72\u9884\u524d\u540c\u4e00\u76ee\u6807\u5bf9\u7167",
+    "cache": "baseline_detections.npz",
+    "gt_id": 61,
+    "edit_start": null,
+    "edit_end": null,
+    "before": 348,
+    "after": 409,
+    "evaluate_start": 346,
+    "evaluate_end": 411
+  },
+  "tracker_config": {
+    "tracker_type": "ocsort",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "delta_t": 3,
+    "inertia": 0.2,
+    "use_byte": false
+  },
+  "input_sha256": "14b7f1f813808b07db32ad880ef4ec8a4dab56e6bed38a159b4d9b8dc72ee4fc",
+  "detector_inference": false,
+  "replay_frames": [
+    1,
+    600
+  ],
+  "global_diagnostic_metrics": {
+    "matched_gt_boxes": 11246,
+    "coverage": 0.8054143092458641,
+    "unmatched_gt_boxes": 2717,
+    "unmatched_with_high_detection": 351,
+    "id_changes_all_runs": 121,
+    "stable_id_changes": 55,
+    "bounded_output_gaps": 212,
+    "same_id_bounded_gaps": 154,
+    "mixed_predicted_ids": 3,
+    "gt_frames_on_mixed_ids": 203,
+    "adjacent_gt_links": 13907,
+    "failed_adjacent_links": 2988,
+    "identity_mixing_details": {
+      "26": [
+        58,
+        49
+      ],
+      "10": [
+        68,
+        69
+      ],
+      "287": [
+        61,
+        44
+      ]
+    }
+  },
+  "target_event": {
+    "config": "S0_clean_control",
+    "gt_id": 61,
+    "before": 348,
+    "after": 409,
+    "event": 1,
+    "pre_id": 808,
+    "post_id": 808,
+    "other_gt_matches": 0,
+    "status": "retained_clean",
+    "evaluation_interval_frames": 60
+  },
+  "warning": "Synthetic observation gaps and anchor-selected stress cases are not natural occlusion recovery benchmarks."
+}

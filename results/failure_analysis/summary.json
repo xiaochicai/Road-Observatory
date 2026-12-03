@@ -1,0 +1,198 @@
+{
+  "sequence": "M1306",
+  "frames": 600,
+  "ultralytics": "8.4.176",
+  "source_size": [
+    1024,
+    540
+  ],
+  "replay_matches_saved_csv": {
+    "bytetrack": true,
+    "ocsort": true
+  },
+  "threshold_sensitivity": {
+    "0.3": {
+      "gt_boxes": 13963,
+      "gt_ids": 52,
+      "detection_recall": 0.9253742032514503,
+      "high_detection_recall": 0.845377067965337,
+      "bytetrack": {
+        "matched_gt_boxes": 11932,
+        "coverage": 0.8545441524027788,
+        "unmatched_with_high_detection": 298,
+        "unmatched_low_only": 696,
+        "unmatched_no_detection": 1037,
+        "stable_id_changes": 69,
+        "event_categories": {
+          "expired_track": 14,
+          "association_or_localization": 55
+        }
+      },
+      "ocsort": {
+        "matched_gt_boxes": 11441,
+        "coverage": 0.8193797894435293,
+        "unmatched_with_high_detection": 378,
+        "unmatched_low_only": 1106,
+        "unmatched_no_detection": 1038,
+        "stable_id_changes": 60,
+        "event_categories": {
+          "association_or_localization": 47,
+          "expired_track": 13
+        }
+      }
+    },
+    "0.5": {
+      "gt_boxes": 13963,
+      "gt_ids": 52,
+      "detection_recall": 0.8968703000787797,
+      "high_detection_recall": 0.8280455489507985,
+      "bytetrack": {
+        "matched_gt_boxes": 11691,
+        "coverage": 0.8372842512354078,
+        "unmatched_with_high_detection": 296,
+        "unmatched_low_only": 559,
+        "unmatched_no_detection": 1417,
+        "stable_id_changes": 57,
+        "event_categories": {
+          "expired_track": 12,
+          "association_or_localization": 44,
+          "low_confidence_gap": 1
+        }
+      },
+      "ocsort": {
+        "matched_gt_boxes": 11246,
+        "coverage": 0.8054143092458641,
+        "unmatched_with_high_detection": 351,
+        "unmatched_low_only": 945,
+        "unmatched_no_detection": 1421,
+        "stable_id_changes": 55,
+        "event_categories": {
+          "expired_track": 12,
+          "association_or_localization": 43
+        }
+      }
+    },
+    "0.7": {
+      "gt_boxes": 13963,
+      "gt_ids": 52,
+      "detection_recall": 0.7876530831483206,
+      "high_detection_recall": 0.7423189858912841,
+      "bytetrack": {
+        "matched_gt_boxes": 10259,
+        "coverage": 0.7347274940915276,
+        "unmatched_with_high_detection": 520,
+        "unmatched_low_only": 367,
+        "unmatched_no_detection": 2817,
+        "stable_id_changes": 28,
+        "event_categories": {
+          "expired_track": 5,
+          "association_or_localization": 22,
+          "low_confidence_gap": 1
+        }
+      },
+      "ocsort": {
+        "matched_gt_boxes": 9967,
+        "coverage": 0.7138150827186135,
+        "unmatched_with_high_detection": 542,
+        "unmatched_low_only": 615,
+        "unmatched_no_detection": 2839,
+        "stable_id_changes": 31,
+        "event_categories": {
+          "expired_track": 6,
+          "association_or_localization": 24,
+          "low_confidence_gap": 1
+        }
+      }
+    }
+  },
+  "occlusion_strata": {
+    "1": {
+      "gt_boxes": 5993,
+      "detection_recall": 0.9858167862506257
+    },
+    "2": {
+      "gt_boxes": 1337,
+      "detection_recall": 0.3575168287210172
+    },
+    "3": {
+      "gt_boxes": 1551,
+      "detection_recall": 0.7891682785299806
+    },
+    "4": {
+      "gt_boxes": 5082,
+      "detection_recall": 0.966745375836285
+    }
+  },
+  "annotation_gaps": [
+    {
+      "gt_id": 50,
+      "before": 155,
+      "after": 211,
+      "missing_frames": 55,
+      "bytetrack_pre_id": 2,
+      "bytetrack_post_id": 2,
+      "ocsort_pre_id": 2,
+      "ocsort_post_id": 2
+    },
+    {
+      "gt_id": 52,
+      "before": 370,
+      "after": 381,
+      "missing_frames": 10,
+      "bytetrack_pre_id": 0,
+      "bytetrack_post_id": 0,
+      "ocsort_pre_id": 0,
+      "ocsort_post_id": 0
+    },
+    {
+      "gt_id": 52,
+      "before": 390,
+      "after": 401,
+      "missing_frames": 10,
+      "bytetrack_pre_id": 0,
+      "bytetrack_post_id": 0,
+      "ocsort_pre_id": 0,
+      "ocsort_post_id": 0
+    },
+    {
+      "gt_id": 60,
+      "before": 330,
+      "after": 341,
+      "missing_frames": 10,
+      "bytetrack_pre_id": 0,
+      "bytetrack_post_id": 0,
+      "ocsort_pre_id": 0,
+      "ocsort_post_id": 0
+    }
+  ],
+  "configs": {
+    "bytetrack": {
+      "tracker_type": "bytetrack",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true
+    },
+    "ocsort": {
+      "tracker_type": "ocsort",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true,
+      "delta_t": 3,
+      "inertia": 0.2,
+      "use_byte": false
+    }
+  },
+  "limitations": [
+    "Exploratory first 600 training frames, not held-out benchmark.",
+    "Independent per-frame one-to-one IoU matching; no official IDSW/IDF1/HOTA claim.",
+    "Unmatched predictions are not called false positives: ignore regions and unmatched GT need official preprocessing.",
+    "Diagnostic categories are evidence buckets, not causal proof. Stable ID change requires >=3 consecutive matched frames on both sides.",
+    "Missing GT is not proof of physical occlusion; no recovery rate claimed for unreviewed annotation gaps."
+  ]
+}
