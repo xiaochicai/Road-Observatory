@@ -17,7 +17,7 @@ A Windows web app and research project for tracking vehicles in UAV video. The p
 
 ## Add a model or tracker
 
-Open **Models and trackers → Import a new resource**.
+Open **Models and trackers → Import a resource**.
 
 - **Model** — Choose YOLO model weights and upload a trusted YOLO detection checkpoint (.pt). Select it in **New task**. The first run validates model loading and supported vehicle classes.
 - **Tracker** — Choose Tracker file and upload a .py or .zip. The upload is stored as **Pending integration**. To make a tracker selectable, integrate it into the backend and expose it in the task form. ByteTrack, OC-SORT, and TrackTrack are available out of the box.
