@@ -45,7 +45,7 @@ __pycache__/
 *.mov
 *.mkv
 *.webm
-!/prensentation/comparison.mp4
+!/docs/milestones/sprint1_bytetrack_vs_ocsort.mp4
 
 # Operating-system and Office temporary files
 .DS_Store

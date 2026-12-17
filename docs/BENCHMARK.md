@@ -1,14 +1,14 @@
 # UAVDT benchmark
 
-Run from the research repository root using the existing demo environment. Install the fixed evaluation package into that environment with the demo dependencies already present.
+Run from the repository root using the platform environment, with `$env:PYTHONPATH` pointing to `Platform\vendor` as in the main README. Install the fixed evaluation package into that environment.
 
 ```powershell
-.venv/Scripts/python.exe -m pip install --no-deps trackeval==1.3.0
-.venv/Scripts/python.exe scripts/run_benchmark.py --data-root D:/BU/601/Datasets --model models/yolo11s.pt --sequences M0801 M1401 --out results/benchmark/gpu-run
-.venv/Scripts/python.exe scripts/run_benchmark.py --data-root D:/BU/601/Datasets --model models/yolo11s.pt --sequences M0801 M1401 --cache-dir results/benchmark/gpu-run --out results/benchmark/replay
+.\Platform\.venv\Scripts\python.exe -m pip install --no-deps trackeval==1.3.0
+.\Platform\.venv\Scripts\python.exe scripts/run_benchmark.py --data-root C:/path/to/UAVDT --model Platform/models/yolo11s.pt --sequences M0801 M1401 --out results/benchmark/gpu-run
+.\Platform\.venv\Scripts\python.exe scripts/run_benchmark.py --data-root C:/path/to/UAVDT --model Platform/models/yolo11s.pt --sequences M0801 M1401 --cache-dir results/benchmark/gpu-run --out results/benchmark/replay
 ```
 
-Use a new output directory for each run. An optional `--trackers` list selects either or both algorithms. TrackEval may report an optional BURST dependency warning. UAVDT box-based metrics do not use that dependency.
+Use a new output directory for each run. An optional `--trackers` list selects a subset of `bytetrack`, `ocsort` and `tracktrack`, or adds the experimental `ocsort_short_gap`. TrackEval may report an optional BURST dependency warning. UAVDT box-based metrics do not use that dependency.
 
 ## Evaluation protocol
 
@@ -25,7 +25,7 @@ Use a new output directory for each run. An optional `--trackers` list selects e
 For an actual wall-clock pipeline measurement, run the separate timing entry point on M0801:
 
 ```powershell
-.venv/Scripts/python.exe scripts/measure_pipeline.py --frames-dir D:/BU/601/Datasets/UAV-benchmark-M/M0801 --model models/yolo11s.pt --out results/benchmark/gpu-run/pipeline_speed.csv
+.\Platform\.venv\Scripts\python.exe scripts/measure_pipeline.py --frames-dir C:/path/to/UAVDT/UAV-benchmark-M/M0801 --model Platform/models/yolo11s.pt --out results/benchmark/gpu-run/pipeline_speed.csv
 ```
 
 The timing loop includes JPEG decode, detector inference and tracker update. It excludes initial warm-up, Web processing, visualization and export. Each tracker runs twice, with reversed order in the second trial.

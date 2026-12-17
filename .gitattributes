@@ -1,0 +1,2 @@
+# Keep third-party code and generated reports out of GitHub's language statistics
+Platform/vendor/** linguist-vendored

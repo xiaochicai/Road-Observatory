@@ -1,9 +1,14 @@
-# 来源说明
+# Third-party components
 
-- YOLO11s 权重：复制自 `D:\BU\601\EC601-Project\models\yolo11s.pt`。
-- Ultralytics 与 OC-SORT：复制自既有项目 `.venv/Lib/site-packages/ultralytics`，版本 8.4.176。原项目已集成 `trackers/oc_sort.py`；平台复用同一实现，不声称是新增原创算法。源码保留文件头和许可证；Ultralytics 许可信息：https://www.ultralytics.com/license 。
-- MariaDB 11.4.5 Windows ZIP：https://archive.mariadb.org/mariadb-11.4.5/winx64-packages/mariadb-11.4.5-winx64.zip 。便携启动方式依据官方文档：https://mariadb.com/docs/server/server-management/install-and-upgrade-mariadb/installing-mariadb/binary-packages/installing-mariadb-windows-zip-packages 。原始发行目录内保留许可证。
-- UAVDT 数据：仅从既有 `D:\BU\601\Datasets` 读取抽样，原数据未改动，未将完整数据集复制进平台。来源和使用限制沿用数据集原有说明。
-- Flask、Waitress、PyMySQL、imageio-ffmpeg 等依赖版本见 requirements.lock.txt，许可见各包发行元数据。
+| Component | Version | How it is used | License |
+| --- | --- | --- | --- |
+| [Ultralytics](https://github.com/ultralytics/ultralytics) | 8.4.176 | Vendored in `Platform/vendor/ultralytics`. Provides YOLO inference and the ByteTrack, OC-SORT and TrackTrack implementations. File headers are kept unchanged. | AGPL-3.0, see `Platform/vendor/ULTRALYTICS-LICENSE` and [ultralytics.com/license](https://www.ultralytics.com/license) |
+| YOLO11s weights | v8.3.0 release asset | Pretrained COCO detector, downloaded separately to `Platform/models/yolo11s.pt`, not stored in Git | AGPL-3.0 (Ultralytics) |
+| [MariaDB](https://mariadb.org/) | 11.4.5 Windows x64 ZIP | Local task database, downloaded separately to `Platform/runtime/`. Started in portable mode following the [official ZIP install guide](https://mariadb.com/docs/server/server-management/install-and-upgrade-mariadb/installing-mariadb/binary-packages/installing-mariadb-windows-zip-packages). The license files stay in the extracted directory. | GPL-2.0 |
+| [TrackEval](https://github.com/JonathonLuiten/TrackEval) | 1.3.0 | HOTA, CLEAR and Identity metrics for the benchmark | MIT |
+| Flask, Waitress, PyMySQL, imageio-ffmpeg and others | See `Platform/requirements.lock.txt` | Web server, database client and video encoding | See each package's metadata |
+| [UAVDT](https://sites.google.com/view/daweidu/projects/uavdt) | — | Benchmark data, read from a local copy. The full dataset is not redistributed here. A few frames appear in figures and the demo clip. | Terms of the original dataset |
 
-本项目交付为本机课程/演示用途。以上许可文件应随相关源码或二进制一起保留。
+The OC-SORT and TrackTrack trackers are the existing Ultralytics implementations. This project does not claim them as new algorithms. The short-gap recovery variant in `scripts/ocsort_short_gap.py` is this project's own experimental extension.
+
+The platform is intended for local coursework and demonstration use. Keep the license files above with the corresponding source code or binaries.
